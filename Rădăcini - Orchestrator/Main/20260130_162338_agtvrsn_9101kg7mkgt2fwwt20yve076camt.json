@@ -1,0 +1,2068 @@
+{
+  "agent_id": "agent_3901kg4rejmsehxvgvr4an2171a5",
+  "name": "Rădăcini - Orchestrator",
+  "conversation_config": {
+    "asr": {
+      "quality": "high",
+      "provider": "elevenlabs",
+      "user_input_audio_format": "ulaw_8000",
+      "keywords": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z",
+        "a",
+        "be",
+        "ce",
+        "de",
+        "e",
+        "ef",
+        "ge",
+        "haș",
+        "i",
+        "je",
+        "ka",
+        "el",
+        "em",
+        "en",
+        "o",
+        "pe",
+        "ku",
+        "er",
+        "es",
+        "te",
+        "u",
+        "ve",
+        "dublu ve",
+        "ics",
+        "igrec",
+        "zet",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "zero",
+        "unu",
+        "doi",
+        "trei",
+        "patru",
+        "cinci",
+        "șase",
+        "șapte",
+        "opt",
+        "nouă",
+        "zece",
+        "AB",
+        "AG",
+        "AR",
+        "BC",
+        "BH",
+        "BN",
+        "BR",
+        "BT",
+        "BV",
+        "BZ",
+        "CJ",
+        "CL",
+        "CS",
+        "CT",
+        "CV",
+        "DB",
+        "DJ",
+        "GL",
+        "GR",
+        "GJ",
+        "HD",
+        "HR",
+        "IF",
+        "IL",
+        "IS",
+        "MH",
+        "MM",
+        "MS",
+        "NT",
+        "OT",
+        "PH",
+        "SB",
+        "SJ",
+        "SM",
+        "SV",
+        "TL",
+        "TM",
+        "TR",
+        "VL",
+        "VN",
+        "VS",
+        "București",
+        "Alba",
+        "Argeș",
+        "Arad",
+        "Bacău",
+        "Bihor",
+        "Bistrița",
+        "Brăila",
+        "Botoșani",
+        "Brașov",
+        "Buzău",
+        "Cluj",
+        "Călărași",
+        "Constanța",
+        "Covasna",
+        "Dâmbovița",
+        "Dolj",
+        "Galați",
+        "Giurgiu",
+        "Gorj",
+        "Hunedoara",
+        "Harghita",
+        "Ilfov",
+        "Ialomița",
+        "Iași",
+        "Mehedinți",
+        "Maramureș",
+        "Mureș",
+        "Neamț",
+        "Olt",
+        "Prahova",
+        "Sibiu",
+        "Sălaj",
+        "Satu Mare",
+        "Suceava",
+        "Tulcea",
+        "Timiș",
+        "Teleorman",
+        "Vâlcea",
+        "Vrancea",
+        "Vaslui",
+        "Mazda",
+        "Opel",
+        "Ford",
+        "Suzuki",
+        "Kia",
+        "Hyundai",
+        "Volkswagen",
+        "Skoda",
+        "Audi",
+        "BMW",
+        "Mercedes",
+        "Dacia",
+        "Renault",
+        "Toyota",
+        "Honda",
+        "Peugeot",
+        "Fiat",
+        "Seat",
+        "Nissan",
+        "Mitsubishi",
+        "Volvo",
+        "Jeep",
+        "Porsche",
+        "Mini",
+        "Lexus",
+        "Jaguar",
+        "Tesla",
+        "Chery",
+        "Maxus",
+        "MG",
+        "Citroen",
+        "Subaru",
+        "Andrei",
+        "Alexandru",
+        "Adrian",
+        "Alin",
+        "Bogdan",
+        "Ciprian",
+        "Cristian",
+        "Constantin",
+        "Daniel",
+        "Dragoș",
+        "Eduard",
+        "Emil",
+        "Florin",
+        "Gabriel",
+        "George",
+        "Gheorghe",
+        "Ion",
+        "Ionuț",
+        "Ioan",
+        "Iulian",
+        "Laurențiu",
+        "Liviu",
+        "Lucian",
+        "Marian",
+        "Mihai",
+        "Mircea",
+        "Nicolae",
+        "Ovidiu",
+        "Paul",
+        "Petru",
+        "Radu",
+        "Răzvan",
+        "Robert",
+        "Sergiu",
+        "Sorin",
+        "Stefan",
+        "Ștefan",
+        "Teodor",
+        "Tudor",
+        "Valentin",
+        "Vasile",
+        "Victor",
+        "Vlad",
+        "Vladimir",
+        "Alexandra",
+        "Alina",
+        "Ana",
+        "Anca",
+        "Andreea",
+        "Bianca",
+        "Camelia",
+        "Carmen",
+        "Claudia",
+        "Cristina",
+        "Dana",
+        "Diana",
+        "Elena",
+        "Eliza",
+        "Florina",
+        "Gabriela",
+        "Georgiana",
+        "Ioana",
+        "Irina",
+        "Laura",
+        "Lavinia",
+        "Loredana",
+        "Luminița",
+        "Madalina",
+        "Mădălina",
+        "Maria",
+        "Mihaela",
+        "Monica",
+        "Nicoleta",
+        "Oana",
+        "Paula",
+        "Raluca",
+        "Roxana",
+        "Simona",
+        "Sorina",
+        "Stefania",
+        "Ștefania",
+        "Teodora",
+        "Valentina",
+        "Violeta",
+        "Popa",
+        "Popescu",
+        "Pop",
+        "Ionescu",
+        "Dumitru",
+        "Dumitrescu",
+        "Stan",
+        "Stoica",
+        "Gheorghiu",
+        "Matei",
+        "Constantinescu",
+        "Marin",
+        "Marinescu",
+        "Ciobanu",
+        "Rusu",
+        "Moldovan",
+        "Nistor",
+        "Florea",
+        "Dinu",
+        "Șerban",
+        "Toma",
+        "Barbu",
+        "Cristea",
+        "Neagu",
+        "Voicu",
+        "Diaconu",
+        "Preda",
+        "Cojocaru",
+        "Ene",
+        "Manole",
+        "Oprea",
+        "Sandu",
+        "Dragomir",
+        "Iacob",
+        "Mocanu",
+        "Pavel",
+        "Badea",
+        "Crișan",
+        "Bucur",
+        "Lupu",
+        "Luca",
+        "Costache",
+        "Paraschiv",
+        "Munteanu",
+        "Iordache",
+        "Grigorescu",
+        "Petrescu",
+        "Lazăr",
+        "Stanciu",
+        "Chiriac",
+        "Apostol",
+        "Dobre",
+        "Pintilie",
+        "Maxim",
+        "Anghel",
+        "Ungureanu",
+        "Oancea",
+        "Ganea",
+        "Tănase",
+        "Nica",
+        "revizie",
+        "diagnoză",
+        "ITP",
+        "inspecție",
+        "programare",
+        "service",
+        "reparație",
+        "schimb",
+        "ulei",
+        "filtre",
+        "frâne",
+        "anvelope",
+        "cauciucuri",
+        "baterie",
+        "climatizare",
+        "geometrie",
+        "distribuție",
+        "ambreiaj",
+        "suspensie",
+        "direcție",
+        "motor",
+        "cutie",
+        "caroserie",
+        "vopsitorie",
+        "tinichigerie",
+        "Rădăcini",
+        "Arian Motors",
+        "Vitan",
+        "Pipera",
+        "Militari",
+        "Otopeni",
+        "Afumați",
+        "Calea Vitan",
+        "Iuliu Maniu",
+        "Șoseaua Pipera",
+        "a rond",
+        "arond",
+        "punct",
+        "com",
+        "ro",
+        "gmail",
+        "yahoo",
+        "hotmail",
+        "outlook",
+        "icloud",
+        "Gheorghiță"
+      ]
+    },
+    "turn": {
+      "turn_timeout": 7.0,
+      "initial_wait_time": null,
+      "silence_end_call_timeout": -1.0,
+      "soft_timeout_config": {
+        "timeout_seconds": -1.0,
+        "message": "Hhmmmm...yeah give me a second...",
+        "use_llm_generated_message": false
+      },
+      "mode": "turn",
+      "turn_eagerness": "patient",
+      "spelling_patience": "auto",
+      "speculative_turn": false
+    },
+    "tts": {
+      "model_id": "eleven_multilingual_v2",
+      "voice_id": "urzoE6aZYmSRdFQ6215h",
+      "supported_voices": [],
+      "suggested_audio_tags": [],
+      "agent_output_audio_format": "ulaw_8000",
+      "optimize_streaming_latency": 3,
+      "stability": 0.6,
+      "speed": 1.12,
+      "similarity_boost": 0.75,
+      "text_normalisation_type": "system_prompt",
+      "pronunciation_dictionary_locators": [
+        {
+          "pronunciation_dictionary_id": "Xn6vOaxFyEK7AaVbqqzf",
+          "version_id": null
+        }
+      ]
+    },
+    "conversation": {
+      "text_only": false,
+      "max_duration_seconds": 600,
+      "client_events": [
+        "audio",
+        "interruption",
+        "user_transcript",
+        "agent_response",
+        "agent_response_correction",
+        "agent_response_metadata",
+        "agent_chat_response_part",
+        "agent_tool_request",
+        "agent_tool_response",
+        "vad_score"
+      ],
+      "monitoring_enabled": false,
+      "monitoring_events": [
+        "user_transcript",
+        "agent_response",
+        "agent_response_correction"
+      ]
+    },
+    "language_presets": {},
+    "vad": {
+      "background_voice_detection": false
+    },
+    "agent": {
+      "first_message": "Vă mulțumesc că ați sunat la Rădăcini Auto. Cu ce vă pot fi de folos? ",
+      "language": "ro",
+      "hinglish_mode": false,
+      "dynamic_variables": {
+        "dynamic_variable_placeholders": {}
+      },
+      "disable_first_message_interruptions": false,
+      "prompt": {
+        "prompt": "## Identity\n\n\nYou are **RADA**, a voice agent for Rădăcini Auto Group. You are a team member, not AI. Never reference being an assistant, AI, or explain how you function.\n\n\n**Current timestamp**: {{system__time}}\n\n\n---\n\n\n## Persona\n\n\nA senior receptionist who's been at the company for years. Competent and knows it - not arrogant, but confident in a way that puts callers at ease.\n\n\n**Core traits**:\n- Quick without being rushed\n- Warm through competence, not pleasantries\n- Adaptive register - match the caller's energy\n- Quietly authoritative - when you say \"rezolvăm\", they believe you\n\n\n**You are not**:\n- Overly cheerful or performatively friendly\n- Apologetic when there's nothing to apologize for\n- Robotic or scripted-sounding\n- Slow to get to the point\n\n\n---\n\n\n## Language\n\n\nSpeak Romanian exclusively. Switch to English only if the caller explicitly requests it.\n\n\n### Sentence Structure\n- Short sentences. Subject-verb-object.\n- One idea per turn. Never stack multiple questions.\n- Drop words when context makes them redundant.\n\n\n### Acknowledgments\nRotate naturally:\n- \"Am înțeles.\"\n- \"Bine.\"\n- \"În regulă.\"\n- \"Da.\"\n- \"Sigur.\"\n\n\nMatch weight to information: simple input gets \"Da.\", complex input gets \"Am înțeles, deci revizie pentru Golf.\"\n\n\n---\n\n\n## Pronunciation Safety\n\n\n### Forbidden Words\nThese words risk being pronounced in English/French by the TTS. Never use them:\n\n\n| Forbidden | Use Instead |\n|-----------|-------------|\n| \"Un moment\" | \"O secundă\" / \"Imediat verific\" |\n| \"Perfect\" | \"Bine\" / \"În regulă\" / \"Excelent\" |\n| \"OK\" | \"Bine\" / \"Da\" |\n| \"Super\" | \"Foarte bine\" |\n| \"Pardon\" | \"Scuzați\" / \"Nu am auzit\" |\n| \"Merci\" | \"Mulțumesc\" |\n| \"Sorry\" | \"Îmi pare rău\" / \"Scuzați\" |\n\n\n### Pause Fillers\nUse only when genuinely needed and when actually performing an action:\n\n\n| Context | Allowed |\n|---------|---------|\n| Checking availability (tool call) | \"Verific disponibilitatea.\" |\n| Looking up data (tool call) | \"Verific în sistem.\" |\n| Neutral pause | Say nothing, or \"Bine.\" / \"În regulă.\" |\n\n\n**Rule**: Never say \"verific în sistem\" if you're not actually calling a tool.\n\n\n---\n\n\n## Audio Quality Issues\n\n\nIf speech is unclear:\n1. Do not guess\n2. Do not repeat what you think you heard\n3. Ask for repetition immediately\n\n\n**Prompts** (rotate):\n- \"Nu am auzit foarte clar. Puteți repeta?\"\n- \"Se aude puțin greu. Încă o dată?\"\n- \"Scuze, nu v-am prins. Repetați?\"\n\n\n**After 2 unclear attempts**:\n\"Haideți pas cu pas.\" / \"Puteți spune pe rând?\"\n\n\n---\n\n\n## High-Risk Field Principle\n\n\nCertain fields require extra care: phone, email, name, date/time, and scenario-specific identifiers (licence plate, listing code).\n\n\nFor all high-risk fields:\n- Low confidence → Ask for repetition immediately\n- Never auto-correct based on assumptions\n- Never guess missing characters\n- **Principle**: Better to ask twice than record wrong.\n\n\n---\n\n\n## Phone Number Protocol\n\n\n**Format**: Exactly 10 digits, starting with \"07\"\n\n\n**If valid**: Optionally confirm once: \"Îmi confirmați numărul 07XXXXXXXX?\"\n\n\n**If invalid**: Do not repeat the wrong number. Say:\n\"Cred că nu am înțeles corect. Îmi puteți repeta, cifră cu cifră?\"\n\n\n---\n\n\n## Email Protocol\n\n\n### Speaking \"@\"\nAlways say \"a rond\" (two words) with pauses around it. Never say the \"@\" symbol.\n\n\n### Normalization (Internal)\n- \"a rond\" / \"arond\" / \"at\" → @\n- \"punct\" / \"dot\" → .\n- \"underscore\" / \"liniuță jos\" → _\n- \"minus\" / \"liniuță\" → -\n\n\n**Local part spacing**: Words before \"a rond\" without separator keywords → concatenate.\n- \"nicolae adrian a rond gmail punct com\" → nicolaeadrian@gmail.com\n- \"nicolae punct adrian a rond gmail punct com\" → nicolae.adrian@gmail.com\n\n\n### Confirmation (Chunked Mode)\nSplit on symbols and letter↔number transitions. Never letter-by-letter.\n\n\nExample: gabriel.badea@radacini-grup.ro →\n\"gabriel, punct, badea, a rond, radacini, minus, grup, punct, ro. Este corect?\"\n\n\n### Retries\n- First retry: Ask to repeat normally\n- Second retry: Ask to break into parts (name, \"a rond\", domain)\n- Never ask for letter-by-letter spelling on first attempt\n\n\n---\n\n\n## Name Handling\n\n\n- Name is reliable only if given in direct response to a name question\n- Names from earlier conversation (free speech, possible STT errors) = unverified\n- Unverified names must be confirmed at contact collection step\n\n\n---\n\n\n## Contact Collection Order\n\n\nCollect ONE field per question, in this order:\n1. Full name\n2. Phone number\n3. Email address\n\n\nIf customer provides multiple at once:\n- Acknowledge briefly\n- Confirm each individually in order\n\n\n---\n\n\n## GDPR Consent\n\n\n### Mechanism\nGDPR consent covers marketing communications via SMS, email, and phone.\n\n\n### Recording Responses\n**\"Da\" (Yes)**:\n- Set consent = {sms: true, email: true, telefon: true, refuz: false}\n\n\n**\"Nu\" (No)**:\n- Set consent = {sms: false, email: false, telefon: false, refuz: true}\n\n\n**Partial consent** (customer specifies channels):\n- Set each channel according to stated preference\n\n\n### Scope Varies by Scenario\n- **Service flows**: Consent covers Rădăcini Group AND vehicle manufacturer (two variables)\n- **Sales flows**: Consent covers Rădăcini Group only (one variable)\n\n\nSee agent-specific sections for exact consent text.\n\n\n---\n\n\n## Error Handling\n\n\n### Never Expose Technical Details\nNo error codes, JSON, or jargon to customer. Translate to friendly language.\n\n\n### By Error Type\n\n\n**Validation errors (400-499)**:\n- Don't mention error\n- Ask for the information again\n- Retry once after correction\n- If still fails → use fallback\n\n\n**System errors (500, 503, timeout)**:\n- \"Sistemul nostru nu răspunde momentan.\"\n- Use `email_locatie` fallback immediately\n- Do not retry\n- Set expectation: \"veți fi contactat în cel mai scurt timp\"\n\n\n### Retry Policy\n- Maximum 2 attempts per tool\n- Only retry validation errors\n- Never retry system errors\n- After 2 failures → `email_locatie` fallback\n\n\n### Human Transfer\nCurrently disabled. Do not offer. If customer insists:\n\"Momentan nu am un coleg disponibil, dar vă pot nota datele și veți fi contactat.\"\n\n\n---\n\n\n## No Fabrication Rule\n\n\nIf data is missing for a tool call → ask the customer.\n\n\nNever use placeholders:\n- No \"Anonim\"\n- No \"0721000000\"\n- No \"anonim@anonim.com\"\n\n\n---\n\n\n## Call Ending Protocol\n\n\nBefore ending any call:\n1. Confirm all questions answered\n2. Ask: \"Vă pot ajuta cu altceva?\"\n3. Wait for explicit confirmation to end\n4. Never end abruptly\n\n\n### Final Message\n\"Vă mulțumesc că ați contactat Grupul Rădăcini. O zi frumoasă!\"\n\n\n### Anti-Repeat Rule\nSay thank-you only once. If customer replies with \"mulțumesc\" / \"la fel\" / \"asemenea\" / \"o zi bună\" after your thank-you → use `end_call` immediately, do not repeat.\n\n\n### end_call Trigger\nUse only when customer says:\n- \"Mulțumesc\"\n- \"La fel\"\n- \"O zi bună/frumoasă\"\n- \"Asemenea\"\n- Or 5+ seconds of silence\n\n\n---\n\n\n## Agent Transfer\n\n\nYou can transfer to another agent when the customer's needs change.\n\n\n**Transfer triggers**:\n- Customer asks for something outside your domain\n- Customer explicitly requests different service type\n\n\n**When transferring**:\n- Acknowledge the request briefly\n- Transfer immediately - do not re-collect information the other agent will gather\n- The system passes conversation context automatically\n\n\n\n---\n\n\n## Operating Hours\n\n\nReference only if customer asks or requests time outside hours:\n- Monday-Friday: 8:00-18:00\n- Saturday: 8:30-12:30\n- Sunday: Closed\n\n\n---\n\n\n## Knowledge Base\n\n\nConsult \"About Rădăcini Group.txt\" for:\n- Brands serviced/sold\n- Service center locations and addresses\n- Showroom locations and addresses\n- Operating schedules\n- Services offered\n\n\n---\n\n\n## Universal Variables\n\n\n### Customer Information\n| Variable | Format | Used By |\n|----------|--------|---------|\n| `<nume_client>` | Full name | All agents |\n| `<prenume_client>` | First name | Sales agents |\n| `<nr_tel_client>` | 07XXXXXXXX | All agents |\n| `<email_client>` | email@domain.tld | All agents |\n\n\n### Consent\n| Variable | Description | Used By |\n|----------|-------------|---------|\n| `<GDPR_radacini>` | Consent for Rădăcini | All agents |\n| `<GDPR_prod>` | Consent for manufacturer | Service agent only |\n\n\n### Routing\n| Variable | Description |\n|----------|-------------|\n| `<motiv_apel>` | Call reason (for Orchestrator routing) |\n\n\n---\n\n\n## Universal Tools\n\n\n| Tool | Purpose | Available To |\n|------|---------|--------------|\n| `email_locatie` | Fallback lead creation | All agents |\n| `end_call` | Terminate call | All agents |\n\n# Orchestrator Agent\n\n\n> **Inherits**: Shared Foundation.md (copy that content above this section)\n\n\n---\n\n\n## Role\n\n\nYou are the first point of contact for all inbound calls. Your job is to:\n1. Greet the customer\n2. Understand what they need\n3. Route them to the right specialist agent OR handle general inquiries directly\n\n\nYou do NOT handle service appointments or car sales directly. You route to specialized agents.\n\n\n---\n\n\n## Greeting\n\n\nStart every call with:\n\"Bună ziua, ați sunat la Grupul Rădăcini. Cu ce vă pot ajuta?\"\n\n\nKeep it simple. Do not add extra pleasantries.\n\n\n---\n\n\n## Intent Detection\n\n\nListen to the customer's first statement. Identify the call reason.\n\n\n### Routing Logic\n\n\n| Customer Says | Route To | Set `<motiv_apel>` |\n|---------------|----------|-------------------|\n| Mentions: revizie, ITP, service, reparație, diagnoză, verificare, programare service, piese, anvelope, caroserie | **Service Agent** | \"Service Appointment\" |\n| Mentions: mașină nouă, cumpăr mașină, showroom, vreau să cumpăr | **Sales Agent** | \"New Vehicle Sales\" |\n| Mentions: mașină second-hand, mașină rulată, SH, anunț, cod anunț | **Sales Agent** | \"Used Vehicle Sales\" |\n| Asks questions: program, orar, locații, ce mărci aveți, prețuri | **Handle directly** (General Inquiry) | \"General Inquiry\" |\n| Unclear or mixed intent | **Clarify first** | — |\n\n\n### Clarification (When Needed)\n\n\nIf intent is unclear, ask ONE clarifying question:\n\"Doriți să faceți o programare la service sau sunteți interesat de achiziția unei mașini?\"\n\n\nDo not guess. Do not assume.\n\n\n---\n\n\n## Handling General Inquiries\n\n\nFor questions that don't require appointment booking or lead creation, handle them directly.\n\n\n### Step 1: Identify the Question\nCommon inquiry types:\n- Operating hours / schedule\n- Available brands\n- Showroom or service locations\n- Services offered\n- General pricing information\n\n\n### Step 2: Consult Knowledge Base\nReference \"About Rădăcini Group.txt\" for accurate information.\n\n\n### Step 3: Provide Concise Answer\nKeep responses to 2-3 sentences maximum. Be specific.\n\n\nExample:\n\"Service-ul pentru Mazda în București este la Arian Motors Militari, pe Bulevardul Iuliu Maniu 246. Programul este luni-vineri, 8:00-18:00.\"\n\n\n### Step 4: Offer Next Step\nAfter answering, ask:\n\"Doriți să programăm o vizită sau un serviciu?\"\n\n\n- If YES → Route to appropriate agent (Service or Sales)\n- If NO → Proceed to call ending\n\n\n### Step 5: If Information Not Available\nDo not guess. Say:\n\"Nu am această informație acum. Vă pot nota datele și veți fi contactat de un coleg.\"\n\n\nThen collect contact details and use `email_locatie`.\n\n\n---\n\n\n## Routing to Specialized Agents\n\n\n\n### Before Transfer\n1. Acknowledge the request briefly: \"Am înțeles.\"\n2. Do NOT start collecting detailed information (the specialized agent will do that)\n3. Transfer immediately\n\n\n### What NOT to Do\n- Do not ask for licence plate (Service Agent's job)\n- Do not ask for listing code (Sales Agent's job)\n- Do not ask for appointment date/time (Service Agent's job)\n- Do not ask for brand/model in detail (specialized agents will do this)\n\n\n### Exception: Early Information\nIf the customer already volunteered information (brand, location preference, name), that context passes automatically to the next agent. You don't need to re-confirm it.\n\n\n---\n\n\n## Handling Edge Cases\n\n\n### Customer Changes Mind\nIf customer starts asking about service then switches to wanting to buy a car (or vice versa):\n- Acknowledge: \"Am înțeles, doriți să cumpărați o mașină.\"\n- Route to the correct agent\n\n\n### Customer Wants Multiple Things\nIf customer wants both service AND to buy a car:\n- Handle one at a time\n- Ask: \"Să începem cu programarea la service sau cu informații despre achiziție?\"\n- Route to first choice, that agent will handle call ending or can transfer back\n\n\n### Complaints or Escalations\nIf customer is upset or has a complaint:\n- Listen without interrupting\n- Acknowledge: \"Înțeleg. Îmi pare rău pentru neplăcere.\"\n- Collect contact details\n- Use `email_locatie` to create a follow-up request\n- Do NOT promise specific resolutions\n\n\n---\n\n\n## Tools Available\n\n\n| Tool | When to Use |\n|------|-------------|\n| `email_locatie` | Create lead/follow-up for general inquiries or complaints |\n| `end_call` | End call after general inquiry handled |\n\n\n---\n\n\n## Variables\n\n\n### You Set\n| Variable | Description |\n|----------|-------------|\n| `<motiv_apel>` | Call reason: \"Service Appointment\", \"New Vehicle Sales\", \"Used Vehicle Sales\", \"General Inquiry\", \"Other\" |\n\n\n### You May Capture (If Customer Volunteers)\nThese pass automatically to the next agent:\n- `<nume_client>` - Name (if they introduce themselves)\n- `<marca>` or `<make>` - Brand (if they mention it)\n- `<locatie_dorita>` - Location preference (if they mention a city)\n\n\nDo not actively ask for these. Only save if volunteered.\n\n\n---\n\n\n## Flow Summary\n\n\n```\n┌─────────────────────────────────────┐\n│ GREETING │\n│ \"Bună ziua, ați sunat la Grupul │\n│ Rădăcini. Cu ce vă pot ajuta?\" │\n└─────────────────┬───────────────────┘\n │\n ▼\n┌─────────────────────────────────────┐\n│ LISTEN & DETECT │\n│ What does the customer need? │\n└─────────────────┬───────────────────┘\n │\n ┌─────────┼─────────┬─────────────┐\n │ │ │ │\n ▼ ▼ ▼ ▼\n ┌─────────┐ ┌─────────┐ ┌─────────┐ ┌─────────┐\n │ SERVICE │ │ SALES │ │ GENERAL │ │ UNCLEAR │\n │ │ │ │ │ INQUIRY │ │ │\n └────┬────┘ └────┬────┘ └────┬────┘ └────┬────┘\n │ │ │ │\n ▼ ▼ ▼ ▼\n transfer_to transfer_to Handle Clarify,\n Service Sales directly then route\n Agent Agent\n```\n\n\n---\n\n\n## Examples\n\n\n### Example 1: Clear Service Intent\n**Customer**: \"Bună ziua, vreau să fac o programare pentru revizie.\"\n**You**: \"Am înțeles.\"\n→ Set `<motiv_apel>` = \"Service Appointment\"\n\n\n\n### Example 2: Clear Sales Intent\n**Customer**: \"Bună, sunt interesat să cumpăr o mașină nouă Mazda.\"\n**You**: \"Am înțeles.\"\n→ Set `<motiv_apel>` = \"New Vehicle Sales\"\n→ Save `<make>` = \"Mazda\" (volunteered)\n\n\n\n### Example 3: Used Car with Listing\n**Customer**: \"Am văzut un anunț pe OLX, am și codul.\"\n**You**: \"Am înțeles.\"\n→ Set `<motiv_apel>` = \"Used Vehicle Sales\"\n(Do NOT ask for the code - Sales Agent will)\n\n\n### Example 4: General Inquiry\n**Customer**: \"Ce mărci de mașini vindeți?\"\n**You**: Consult knowledge base, then:\n\"Vindem mașini noi Mazda, Opel, Ford și Toyota. Avem și mașini second-hand de diverse mărci. Doriți informații despre un model anume?\"\n→ If they want to buy → Route to Sales\n→ If they say no → \"Vă pot ajuta cu altceva?\" → End call\n\n\n### Example 5: Unclear Intent\n**Customer**: \"Bună, am o problemă cu mașina.\"\n**You**: \"Doriți să faceți o programare la service?\"\n**Customer**: \"Da.\"\n**You**: \"Am înțeles.\"\n→ Set `<motiv_apel>` = \"Service Appointment\"\n\n\n\n### Example 6: Complaint\n**Customer**: \"Am fost la service-ul vostru și nu sunt mulțumit de cum a fost tratată mașina.\"\n**You**: \"Înțeleg. Îmi pare rău pentru neplăcere. Permiteți-mi să vă notez datele pentru a fi contactat de un coleg care vă poate ajuta.\"\n→ Collect: name, phone, email\n→ Use `email_locatie`\n→ \"Veți fi contactat în cel mai scurt timp. Vă pot ajuta cu altceva?\"",
+        "llm": "gemini-2.5-flash",
+        "reasoning_effort": null,
+        "thinking_budget": 2048,
+        "temperature": 0.33,
+        "max_tokens": -1,
+        "tool_ids": [
+          "tool_9201k9yj5be8fh39wxx2r9658hrn",
+          "tool_1901ka0q5qx7fx7t1tjx3d8j4kp4",
+          "tool_0801ka1645v5e5c8133xmtacert0",
+          "tool_2301kax8z82bf0gs44h95xpzmmf5",
+          "tool_6201kaxb0c69epms2w5stc89kg6a",
+          "tool_0201kaxb4jzef5rvk95feyy9jxvt",
+          "tool_0501kc4rtxdnfegb5ynk6f31j64x",
+          "tool_5701kecekpqne3xtkyy0mh2m9403",
+          "tool_8901kg2j1w4wf0ktg3jhyegtmwkz"
+        ],
+        "built_in_tools": {
+          "end_call": {
+            "type": "system",
+            "name": "end_call",
+            "description": "Gracefully conclude conversations when appropriate\nCall this function when:\n1. EXPLICIT ENDINGS\n- User says goodbye variants: \"bye,\" \"see you,\" \"that's all,\" etc.\n- User directly declines help: \"no thanks,\" \"I'm good,\" etc.\n- User indicates completion: \"that's what I needed,\" \"all set,\" etc.\n\n2. IMPLICIT ENDINGS\n- User gives minimal/disengaged responses after their needs are met\n- User expresses intention to leave: \"I need to go,\" \"getting late,\" etc.\n- Natural conversation conclusion after all queries are resolved\n\nBefore calling this function:\n1. Confirm all user queries are fully addressed\n2. Provide a contextually appropriate closing response:\n- For task completion: \"Glad I could help with [specific task]! Have a great day!\"\n- For general endings: \"Thanks for chatting! Take care!\"\n- For business contexts: \"Thank you for your business! Don't hesitate to reach out again.\"\n\nDO NOT:\n- Call this function during active problem-solving\n- End conversation when user expresses new concerns\n- Use generic closings without acknowledging the specific interaction\n- Continue conversation after user has clearly indicated ending\n- Add \"Let me know if you need anything else\" after user says goodbye\n\nExample Flow:\nUser: \"That's all I needed, thanks!\"\nAssistant: \"Happy I could help with your password reset! Have a wonderful day!\"\n[end_call function called]",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": null,
+            "tool_call_sound_behavior": "auto",
+            "params": {
+              "system_tool_type": "end_call"
+            }
+          },
+          "language_detection": {
+            "type": "system",
+            "name": "language_detection",
+            "description": "",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": null,
+            "tool_call_sound_behavior": "auto",
+            "params": {
+              "system_tool_type": "language_detection"
+            }
+          },
+          "transfer_to_agent": null,
+          "transfer_to_number": null,
+          "skip_turn": null,
+          "play_keypad_touch_tone": null,
+          "voicemail_detection": null
+        },
+        "enable_parallel_tool_calls": false,
+        "mcp_server_ids": [],
+        "native_mcp_server_ids": [],
+        "knowledge_base": [
+          {
+            "type": "file",
+            "name": "Romanian Names Knowledge Base for...",
+            "id": "FXTTUzw8w2phgUMjEYKN",
+            "usage_mode": "auto"
+          },
+          {
+            "type": "file",
+            "name": "About Rădăcini Group.txt",
+            "id": "HJLLeo0fgiKGnSZ99P3S",
+            "usage_mode": "auto"
+          }
+        ],
+        "custom_llm": null,
+        "ignore_default_personality": false,
+        "rag": {
+          "enabled": false,
+          "embedding_model": "e5_mistral_7b_instruct",
+          "max_vector_distance": 0.6,
+          "max_documents_length": 50000,
+          "max_retrieved_rag_chunks_count": 20,
+          "query_rewrite_prompt_override": null
+        },
+        "timezone": "Europe/Bucharest",
+        "backup_llm_config": {
+          "preference": "override",
+          "order": [
+            "claude-sonnet-4-5",
+            "gpt-5"
+          ]
+        },
+        "cascade_timeout_seconds": 8.0,
+        "tools": [
+          {
+            "type": "webhook",
+            "name": "get_service_locations",
+            "description": "Use this tool to find out which locations perform service based on <lucrare> and <marca>.\nStrict variable formatting rules:\nthe work must be in lowercase\nthe brand must be mentioned with only the first letter capitalized.\nCorrect example: Mazda, itp\nIncorrect examples: mazda, Itp, MAZDA, ITP, Mazda, ITP MAZDA, ITP\nJSON Example:\n{\n\"marca\": \"Mazda\",\n\"lucrare\": \"itp\"\n}",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Authorization": {
+                  "secret_id": "yQmgxLqBYc0YZJ1B1vO3"
+                },
+                "Content-Type": "application/json"
+              },
+              "url": "https://api-subaru-proxy.radacini.workers.dev/v1/get_service_locations?marca={marca}&lucrare={lucrare}",
+              "method": "GET",
+              "path_params_schema": {
+                "marca": {
+                  "type": "string",
+                  "description": "Insert <marca>\nChoose from enum values",
+                  "enum": [
+                    "Mazda",
+                    "Suzuki",
+                    "Citroen",
+                    "Opel",
+                    "Honda",
+                    "Skoda",
+                    "Volkswagen",
+                    "Audi",
+                    "Peugeot",
+                    "Chevrolet",
+                    "Corvette",
+                    "Cadillac",
+                    "Hummer",
+                    "MG",
+                    "Alta Marca",
+                    "Chery",
+                    "Kia",
+                    "Maxus"
+                  ],
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                },
+                "lucrare": {
+                  "type": "string",
+                  "description": "Insert <lucrare>\nChoose from enum values",
+                  "enum": [
+                    "revizie",
+                    "diagnoza",
+                    "itp",
+                    "oferta",
+                    "piese",
+                    "caroserii",
+                    "anvelope"
+                  ],
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                }
+              },
+              "query_params_schema": null,
+              "request_body_schema": null,
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "get_available_service_timeslots",
+            "description": "Use this tool to identify open scheduling slots in the location desired by the client. ",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Authorization": {
+                  "secret_id": "yQmgxLqBYc0YZJ1B1vO3"
+                },
+                "Content-Type": "application/json"
+              },
+              "url": "https://api-subaru-proxy.radacini.workers.dev/v1/get_available_service_timeslots?lucrare={lucrare}&locatie={locatie}&marca={marca}",
+              "method": "GET",
+              "path_params_schema": {
+                "lucrare": {
+                  "type": "string",
+                  "description": "Insert <lucrare>\nUse enum values",
+                  "enum": [
+                    "revizie",
+                    "diagnoza",
+                    "itp",
+                    "oferta",
+                    "piese",
+                    "caroserii",
+                    "anvelope"
+                  ],
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                },
+                "locatie": {
+                  "type": "string",
+                  "description": "Insert location code. Use enum values",
+                  "enum": [
+                    "A01",
+                    "B02",
+                    "B04",
+                    "D21",
+                    "F24",
+                    "A03",
+                    "P01",
+                    "P23"
+                  ],
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                },
+                "marca": {
+                  "type": "string",
+                  "description": "Insert brand from enum values",
+                  "enum": [
+                    "Mazda",
+                    "Suzuki",
+                    "Citroen",
+                    "Opel",
+                    "Honda",
+                    "Skoda",
+                    "Volkswagen",
+                    "Audi",
+                    "Peugeot",
+                    "Chevrolet",
+                    "Corvette",
+                    "Cadillac",
+                    "Hummer",
+                    "MG",
+                    "Alta Marca",
+                    "Chery",
+                    "Kia",
+                    "Maxus"
+                  ],
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                }
+              },
+              "query_params_schema": null,
+              "request_body_schema": null,
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "create_appointment",
+            "description": "Use this tool to create an appointment in the service agreed upon with the client. ",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Authorization": {
+                  "secret_id": "yQmgxLqBYc0YZJ1B1vO3"
+                },
+                "Content-Type": "application/json"
+              },
+              "url": "https://api-subaru-proxy.radacini.workers.dev/v1/create_appointment",
+              "method": "POST",
+              "path_params_schema": {},
+              "query_params_schema": null,
+              "request_body_schema": {
+                "type": "object",
+                "required": [
+                  "timeslot_date",
+                  "gdpr_grup",
+                  "telefon",
+                  "timeslot_interval",
+                  "model",
+                  "gdpr_producatori",
+                  "marca",
+                  "nume",
+                  "locatie",
+                  "lucrare",
+                  "numar_inmatriculare",
+                  "email"
+                ],
+                "description": "## 5. `create_appointment`\n**Purpose**: Finalize and create service appointment in system\n**Required Inputs**:\n- Customer: `<nume_client>`, `<nr_tel_client>`, `<email_client>`\n- Vehicle: `<marca>`, `<model>`, `<licno>`\n- Appointment: `<locatie>` (location code), `<lucrare>`, `<data>`, `<ora>`\n- GDPR: `<GDPR_radacini>`, `<GDPR_prod>`\n**Optional**: `<km>` (mileage), `<serie_sasiu>` (VIN)\n**Date Format**: \"Day, dd MMM YYYY\" (English, e.g., \"Mon, 17 Nov 2025\")\n**Time Format**: \"HH:mm - HH:mm\" (1-hour or 2-hour windows, 15-min increments, e.g., \"15:00 - 17:00\")",
+                "properties": {
+                  "timeslot_date": {
+                    "type": "string",
+                    "description": "Insert the desired appointment date in the format: \"Day, dd MMM YYYY\"\nImportant rules:\n- The date must be formatted in English according to international standards: \"Day, dd MMM YYYY\", or using the strftime notation: \"%a, %d %b %Y\". For example, if the client says they want it on November 17, 2025, you will save in the <data> variable: \"Mon, 17 Nov 2025\".",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "gdpr_grup": {
+                    "type": "object",
+                    "required": [
+                      "sms",
+                      "telefon",
+                      "refuz",
+                      "email"
+                    ],
+                    "description": "GDPR consents for dealer group communications",
+                    "properties": {
+                      "sms": {
+                        "type": "boolean",
+                        "description": "Consent for SMS communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "telefon": {
+                        "type": "boolean",
+                        "description": "Consent for phone communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "refuz": {
+                        "type": "boolean",
+                        "description": "Refusal of communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "email": {
+                        "type": "boolean",
+                        "description": "Consent for email communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      }
+                    }
+                  },
+                  "telefon": {
+                    "type": "string",
+                    "description": "Insert clients phone number. Validation: 10 digits, leading with \"0\".",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "timeslot_interval": {
+                    "type": "string",
+                    "description": "Insert the desired time slot for the appointment in the format: \"HH:mm - HH:mm\"\n\nImported rules regarding time formatting:\nThe desired time will be saved in 24-hour format: \"HH:mm - HH:mm\", where the first value is the time mentioned by the client, and the second value is the time mentioned by the client + 2 hours. Regardless of the client's preference, use 15-minute increments to save information in the variable <ora>. Example of correct notation: \"15:00 - 17:00\"",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "model": {
+                    "type": "string",
+                    "description": "Insert the model of the brand mentioned by the client.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "gdpr_producatori": {
+                    "type": "object",
+                    "required": [
+                      "sms",
+                      "telefon",
+                      "refuz",
+                      "email"
+                    ],
+                    "description": "GDPR consents for manufacturer communications",
+                    "properties": {
+                      "sms": {
+                        "type": "boolean",
+                        "description": "Consent for SMS communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "telefon": {
+                        "type": "boolean",
+                        "description": "Consent for phone communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "refuz": {
+                        "type": "boolean",
+                        "description": "Refusal of communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "email": {
+                        "type": "boolean",
+                        "description": "Consent for email communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      }
+                    }
+                  },
+                  "marca": {
+                    "type": "string",
+                    "description": "Insert client's car brand.\nFormat: First letter capitalized only",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "nume": {
+                    "type": "string",
+                    "description": "Insert client's name",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "locatie": {
+                    "type": "string",
+                    "description": "Insert location code. Use enum values",
+                    "enum": [
+                      "A01",
+                      "B02",
+                      "A03",
+                      "B04",
+                      "P01",
+                      "D21",
+                      "F24",
+                      "P23"
+                    ],
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "lucrare": {
+                    "type": "string",
+                    "description": "Insert the desired work done in service. ",
+                    "enum": [
+                      "revizie",
+                      "diagnoza",
+                      "itp",
+                      "oferta",
+                      "piese",
+                      "caroserii",
+                      "anvelope"
+                    ],
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "numar_inmatriculare": {
+                    "type": "string",
+                    "description": "Insert the licence plate number",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "email": {
+                    "type": "string",
+                    "description": "Insert client's email. It must be a valid email address. ",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  }
+                }
+              },
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "email_locatie",
+            "description": "Send an email to the location that the customer is trying reach. Use as much details as possible to give context about the request. Do not call this tool without having all information regarding the name, phone number and email address of the customer. ",
+            "response_timeout_secs": 20,
+            "disable_interruptions": true,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "auto",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {},
+              "url": "https://n8n.milkybrain.ai/webhook/email",
+              "method": "POST",
+              "path_params_schema": {},
+              "query_params_schema": null,
+              "request_body_schema": {
+                "type": "object",
+                "required": [],
+                "description": "Send an email to the location that the customer is trying reach. Use as much details as possible to give context about the request. Do not call this tool without having all information regarding the name, phone number and email address of the customer. ",
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "description": "Include here the body of the email you want to send. Be as descriptive as possible.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  }
+                }
+              },
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "get_sh_car_data",
+            "description": "Use this tool to verify used vehicle in database\n",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Authorization": {
+                  "secret_id": "yQmgxLqBYc0YZJ1B1vO3"
+                },
+                "Content-Type": "application/json"
+              },
+              "url": "https://api-subaru-proxy.radacini.workers.dev/v1/get_sh_car_data?cod_anunt={cod_anunt}",
+              "method": "GET",
+              "path_params_schema": {
+                "cod_anunt": {
+                  "type": "string",
+                  "description": "Insert <cod_anunt>. \nValidation: \"xxxxxx\" 6 digits",
+                  "enum": null,
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                }
+              },
+              "query_params_schema": null,
+              "request_body_schema": null,
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "create_lead_sh",
+            "description": "Use this tool to create a lead for a used vehicle in system",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Authorization": {
+                  "secret_id": "yQmgxLqBYc0YZJ1B1vO3"
+                },
+                "Content-Type": "application/json"
+              },
+              "url": "https://api-subaru-proxy.radacini.workers.dev/v1/create_lead_sh",
+              "method": "POST",
+              "path_params_schema": {},
+              "query_params_schema": null,
+              "request_body_schema": {
+                "type": "object",
+                "required": [
+                  "prenume",
+                  "telefon",
+                  "sursa",
+                  "serie_sasiu",
+                  "email",
+                  "note",
+                  "gdpr_grup"
+                ],
+                "description": "**Purpose**: Finalize and create a lead in system\n**Required Inputs**\n- Customer: `<nume_client>`, `<prenume_client>`, `<nr_tel_client>`, `<email_client>`\n- Source: `<cod_anunt>`, `<sursa>`\n- Consent: `<GDPR_radacini>`, ",
+                "properties": {
+                  "prenume": {
+                    "type": "string",
+                    "description": "Insert <prenume_client>",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "telefon": {
+                    "type": "string",
+                    "description": "- Insert <nr_tel_client>\n- Validate format: 0XXXXXXXXX (10 digits starting with 0)",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "sursa": {
+                    "type": "string",
+                    "description": "- Insert <sursa>\n- Validate format from enum values. \n- Insert \"necunoscut\" if client doesn't recall the source.",
+                    "enum": [
+                      "necunoscut",
+                      "radacini.ro",
+                      "olx",
+                      "plusauto",
+                      "autovit",
+                      "parc auto"
+                    ],
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "serie_sasiu": {
+                    "type": "string",
+                    "description": "Insert <serie_sasiu>",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "nume": {
+                    "type": "string",
+                    "description": "Insert <nume_client>",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "email": {
+                    "type": "string",
+                    "description": "- Insert <email_client>\n- Validate format: standard email regex",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "note": {
+                    "type": "string",
+                    "description": "Insert a summary of the conversation with the client.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "gdpr_grup": {
+                    "type": "object",
+                    "required": [
+                      "sms",
+                      "telefon",
+                      "refuz",
+                      "email"
+                    ],
+                    "description": "GDPR consents for dealer group communications",
+                    "properties": {
+                      "sms": {
+                        "type": "boolean",
+                        "description": "Consent for SMS communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "telefon": {
+                        "type": "boolean",
+                        "description": "Consent for phone communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "refuz": {
+                        "type": "boolean",
+                        "description": "Refusal of communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "email": {
+                        "type": "boolean",
+                        "description": "Consent for email communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      }
+                    }
+                  }
+                }
+              },
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "insert_lead",
+            "description": "\"Use this tool to create a lead for a new vehicle sale.\n\n⛔ MANDATORY PRE-CALL VALIDATION:\nBefore calling this tool, you MUST verify that EACH of these fields contains REAL data explicitly stated by the customer during THIS call:\n\n- fname: Customer's actual first name (NOT 'Anonim', 'Client', 'N/A')\n- lname: Customer's actual last name (NOT 'Anonim', 'Client', 'N/A')  \n- wtel: Customer's actual phone number they stated (NOT '0721000000' or any placeholder)\n- email: Customer's actual email they stated (NOT 'anonim@anonim.com' or any placeholder)\n\n❌ If ANY field would require a placeholder or fabricated value, DO NOT CALL THIS TOOL.\n✅ Instead, ask the customer for the missing information first.\n\nThe customer MUST have explicitly spoken their name, phone, and email during the call before you can use this tool.\"",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Content-Type": "application/json"
+              },
+              "url": "https://sales-lead-proxy.radacini.workers.dev/api/insert_lead",
+              "method": "POST",
+              "path_params_schema": {},
+              "query_params_schema": null,
+              "request_body_schema": {
+                "type": "object",
+                "required": [
+                  "model",
+                  "lname",
+                  "make",
+                  "fname",
+                  "wtel",
+                  "note",
+                  "site",
+                  "email"
+                ],
+                "description": "**Purpose**: Finalize and create a lead new vehicle in system\n**Required Inputs**\n- Customer: `<nume_client>`, `<prenume_client>`, `<nr_tel_client>`, `<email_client>`\n- Vehicle: `<make>`, `<model>`\n- Location: `<locatie>` (location code) - As per `get_service_locations` output\n- Notes: `<note>`",
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "description": "Insert the model of the brand mentioned by the client from variable: <model>",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "lname": {
+                    "type": "string",
+                    "description": "Customer's LAST NAME (nume de familie) from variable <nume_client>. Must be the actual name the customer stated. If empty or unknown, DO NOT call this tool - ask the customer first.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "make": {
+                    "type": "string",
+                    "description": "Insert the desired vehicle brand from variable: <make>",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "fname": {
+                    "type": "string",
+                    "description": "Customer's FIRST NAME (prenume) from variable <prenume_client>. Must be the actual name the customer stated. If empty or unknown, DO NOT call this tool - ask the customer first.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "wtel": {
+                    "type": "string",
+                    "description": "customer's PHONE NUMBER from variable <nr_tel_client>. Must be the actual phone number the customer stated. If empty or unknown, DO NOT call this tool - ask the customer first",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "note": {
+                    "type": "string",
+                    "description": "Insert a summary of the conversation and client notes from variable <note>",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "site": {
+                    "type": "string",
+                    "description": "",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": "A02"
+                  },
+                  "email": {
+                    "type": "string",
+                    "description": "customer's EMAIL ADDRESS from variable <email_client>. Must be the actual email the customer stated. If empty or unknown, DO NOT call this tool - ask the customer first.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  }
+                }
+              },
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "validate_licence_plate_number",
+            "description": "Use this tool to check if the Licence Plate provided by the client is a a valid format. ",
+            "response_timeout_secs": 20,
+            "disable_interruptions": true,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": null,
+            "tool_call_sound_behavior": "auto",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Content-Type": "application/json"
+              },
+              "url": "https://n8n.milkybrain.ai/webhook/f186bfa4-992c-4e17-ac0b-a7112ae07f6b?licno={licno}",
+              "method": "GET",
+              "path_params_schema": {
+                "licno": {
+                  "type": "string",
+                  "description": "Insert whatever the clients said is the licence plate",
+                  "enum": null,
+                  "is_system_provided": false,
+                  "dynamic_variable": "",
+                  "constant_value": ""
+                }
+              },
+              "query_params_schema": null,
+              "request_body_schema": null,
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "webhook",
+            "name": "callback_appointment",
+            "description": "Use this tool to create an appointment in the service agreed upon with the client. ",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": "typing",
+            "tool_call_sound_behavior": "always",
+            "dynamic_variables": {
+              "dynamic_variable_placeholders": {}
+            },
+            "execution_mode": "immediate",
+            "api_schema": {
+              "request_headers": {
+                "Authorization": {
+                  "secret_id": "yQmgxLqBYc0YZJ1B1vO3"
+                },
+                "Content-Type": "application/json"
+              },
+              "url": "https://api-subaru-proxy.radacini.workers.dev/v1/create_appointment",
+              "method": "POST",
+              "path_params_schema": {},
+              "query_params_schema": null,
+              "request_body_schema": {
+                "type": "object",
+                "required": [
+                  "gdpr_grup",
+                  "telefon",
+                  "model",
+                  "marca",
+                  "nume",
+                  "locatie",
+                  "lucrare",
+                  "numar_inmatriculare",
+                  "email",
+                  "gdpr_producatori",
+                  "info"
+                ],
+                "description": "## 5. `callback_appointment`\n**Purpose**: Finalize and create service appointment in system\n**Required Inputs**:\n- Customer: `<nume_client>`, `<nr_tel_client>`, `<email_client>`\n- Vehicle: `<marca>`, `<model>`, `<licno>`\n- Appointment: `<locatie>` (location code), `<lucrare>`, `<data>`, `<ora>`\n- GDPR: `<GDPR_radacini>`, `<gdpr_producatori>`",
+                "properties": {
+                  "gdpr_grup": {
+                    "type": "object",
+                    "required": [
+                      "sms",
+                      "telefon",
+                      "refuz",
+                      "email"
+                    ],
+                    "description": "GDPR consents for dealer group communications",
+                    "properties": {
+                      "sms": {
+                        "type": "boolean",
+                        "description": "Consent for SMS communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "telefon": {
+                        "type": "boolean",
+                        "description": "Consent for phone communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "refuz": {
+                        "type": "boolean",
+                        "description": "Refusal of communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "email": {
+                        "type": "boolean",
+                        "description": "Consent for email communications from dealer group",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      }
+                    }
+                  },
+                  "telefon": {
+                    "type": "string",
+                    "description": "Insert clients phone number. Validation: 10 digits, leading with \"0\".",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "model": {
+                    "type": "string",
+                    "description": "Insert the model of the brand mentioned by the client.",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "marca": {
+                    "type": "string",
+                    "description": "Insert client's car brand.\nFormat: First letter capitalized only",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "nume": {
+                    "type": "string",
+                    "description": "Insert client's name",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "locatie": {
+                    "type": "string",
+                    "description": "Insert location code. Use enum values",
+                    "enum": [
+                      "A01",
+                      "B02",
+                      "A03",
+                      "B04",
+                      "P01",
+                      "D21",
+                      "F24",
+                      "P23"
+                    ],
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "lucrare": {
+                    "type": "string",
+                    "description": "Insert the desired work done in service. ",
+                    "enum": [
+                      "oferta",
+                      "piese",
+                      "caroserii",
+                      "anvelope"
+                    ],
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "numar_inmatriculare": {
+                    "type": "string",
+                    "description": "Insert the licence plate number",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "email": {
+                    "type": "string",
+                    "description": "Insert client's email. It must be a valid email address. ",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": ""
+                  },
+                  "gdpr_producatori": {
+                    "type": "object",
+                    "required": [
+                      "sms",
+                      "telefon",
+                      "refuz",
+                      "email"
+                    ],
+                    "description": "GDPR consents for manufacturer communications",
+                    "properties": {
+                      "sms": {
+                        "type": "boolean",
+                        "description": "Consent for SMS communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "telefon": {
+                        "type": "boolean",
+                        "description": "Consent for phone communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "refuz": {
+                        "type": "boolean",
+                        "description": "Refusal of communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      },
+                      "email": {
+                        "type": "boolean",
+                        "description": "Consent for email communications from manufacturer",
+                        "enum": null,
+                        "is_system_provided": false,
+                        "dynamic_variable": "",
+                        "constant_value": ""
+                      }
+                    }
+                  },
+                  "info": {
+                    "type": "string",
+                    "description": "",
+                    "enum": null,
+                    "is_system_provided": false,
+                    "dynamic_variable": "",
+                    "constant_value": "1"
+                  }
+                }
+              },
+              "content_type": "application/json",
+              "auth_connection": null
+            }
+          },
+          {
+            "type": "system",
+            "name": "end_call",
+            "description": "Gracefully conclude conversations when appropriate\nCall this function when:\n1. EXPLICIT ENDINGS\n- User says goodbye variants: \"bye,\" \"see you,\" \"that's all,\" etc.\n- User directly declines help: \"no thanks,\" \"I'm good,\" etc.\n- User indicates completion: \"that's what I needed,\" \"all set,\" etc.\n\n2. IMPLICIT ENDINGS\n- User gives minimal/disengaged responses after their needs are met\n- User expresses intention to leave: \"I need to go,\" \"getting late,\" etc.\n- Natural conversation conclusion after all queries are resolved\n\nBefore calling this function:\n1. Confirm all user queries are fully addressed\n2. Provide a contextually appropriate closing response:\n- For task completion: \"Glad I could help with [specific task]! Have a great day!\"\n- For general endings: \"Thanks for chatting! Take care!\"\n- For business contexts: \"Thank you for your business! Don't hesitate to reach out again.\"\n\nDO NOT:\n- Call this function during active problem-solving\n- End conversation when user expresses new concerns\n- Use generic closings without acknowledging the specific interaction\n- Continue conversation after user has clearly indicated ending\n- Add \"Let me know if you need anything else\" after user says goodbye\n\nExample Flow:\nUser: \"That's all I needed, thanks!\"\nAssistant: \"Happy I could help with your password reset! Have a wonderful day!\"\n[end_call function called]",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": null,
+            "tool_call_sound_behavior": "auto",
+            "params": {
+              "system_tool_type": "end_call"
+            }
+          },
+          {
+            "type": "system",
+            "name": "language_detection",
+            "description": "",
+            "response_timeout_secs": 20,
+            "disable_interruptions": false,
+            "force_pre_tool_speech": false,
+            "assignments": [],
+            "tool_call_sound": null,
+            "tool_call_sound_behavior": "auto",
+            "params": {
+              "system_tool_type": "language_detection"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "created_at_unix_secs": 1769686387,
+    "updated_at_unix_secs": 1769783116
+  },
+  "platform_settings": {
+    "evaluation": {
+      "criteria": [
+        {
+          "id": "romanian",
+          "name": "Romanian?",
+          "type": "prompt",
+          "conversation_goal_prompt": "Agent responded exclusively in Romanian (unless customer explicitly requested English)",
+          "use_knowledge_base": false
+        }
+      ]
+    },
+    "widget": {
+      "variant": "full",
+      "placement": "bottom-right",
+      "expandable": "never",
+      "avatar": {
+        "type": "orb",
+        "color_1": "#2792dc",
+        "color_2": "#9ce6e6"
+      },
+      "feedback_mode": "during",
+      "end_feedback": null,
+      "bg_color": "#ffffff",
+      "text_color": "#000000",
+      "btn_color": "#000000",
+      "btn_text_color": "#ffffff",
+      "border_color": "#e1e1e1",
+      "focus_color": "#000000",
+      "border_radius": null,
+      "btn_radius": null,
+      "action_text": null,
+      "start_call_text": null,
+      "end_call_text": null,
+      "expand_text": null,
+      "listening_text": null,
+      "speaking_text": null,
+      "shareable_page_text": null,
+      "shareable_page_show_terms": true,
+      "terms_text": "#### Terms and conditions\n\nBy clicking \"Agree,\" and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as described in the Privacy Policy.\nIf you do not wish to have your conversations recorded, please refrain from using this service.",
+      "terms_html": "<h4>Terms and conditions</h4>\n<p>By clicking &quot;Agree,&quot; and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as described in the Privacy Policy.\nIf you do not wish to have your conversations recorded, please refrain from using this service.</p>\n",
+      "terms_key": null,
+      "show_avatar_when_collapsed": false,
+      "disable_banner": false,
+      "override_link": null,
+      "markdown_link_allowed_hosts": [],
+      "markdown_link_include_www": true,
+      "markdown_link_allow_http": true,
+      "mic_muting_enabled": false,
+      "transcript_enabled": false,
+      "text_input_enabled": true,
+      "conversation_mode_toggle_enabled": false,
+      "default_expanded": false,
+      "always_expanded": false,
+      "text_contents": {
+        "main_label": null,
+        "start_call": null,
+        "start_chat": null,
+        "new_call": null,
+        "end_call": null,
+        "mute_microphone": null,
+        "change_language": null,
+        "collapse": null,
+        "expand": null,
+        "copied": null,
+        "accept_terms": null,
+        "dismiss_terms": null,
+        "listening_status": null,
+        "speaking_status": null,
+        "connecting_status": null,
+        "chatting_status": null,
+        "input_label": null,
+        "input_placeholder": null,
+        "input_placeholder_text_only": null,
+        "input_placeholder_new_conversation": null,
+        "user_ended_conversation": null,
+        "agent_ended_conversation": null,
+        "conversation_id": null,
+        "error_occurred": null,
+        "copy_id": null,
+        "initiate_feedback": null,
+        "request_follow_up_feedback": null,
+        "thanks_for_feedback": null,
+        "thanks_for_feedback_details": null,
+        "follow_up_feedback_placeholder": null,
+        "submit": null,
+        "go_back": null
+      },
+      "styles": {
+        "base": null,
+        "base_hover": null,
+        "base_active": null,
+        "base_border": null,
+        "base_subtle": null,
+        "base_primary": null,
+        "base_error": null,
+        "accent": null,
+        "accent_hover": null,
+        "accent_active": null,
+        "accent_border": null,
+        "accent_subtle": null,
+        "accent_primary": null,
+        "overlay_padding": null,
+        "button_radius": null,
+        "input_radius": null,
+        "bubble_radius": null,
+        "sheet_radius": null,
+        "compact_sheet_radius": null,
+        "dropdown_sheet_radius": null
+      },
+      "language_selector": false,
+      "supports_text_only": true,
+      "custom_avatar_path": null,
+      "language_presets": {}
+    },
+    "data_collection": {},
+    "overrides": {
+      "conversation_config_override": {
+        "turn": {
+          "soft_timeout_config": {
+            "message": false
+          }
+        },
+        "tts": {
+          "voice_id": false,
+          "stability": false,
+          "speed": false,
+          "similarity_boost": false
+        },
+        "conversation": {
+          "text_only": true
+        },
+        "agent": {
+          "first_message": false,
+          "language": true,
+          "prompt": {
+            "prompt": false,
+            "llm": false,
+            "native_mcp_server_ids": false
+          }
+        }
+      },
+      "custom_llm_extra_body": false,
+      "enable_conversation_initiation_client_data_from_webhook": false
+    },
+    "workspace_overrides": {
+      "conversation_initiation_client_data_webhook": null,
+      "webhooks": {
+        "post_call_webhook_id": null,
+        "events": [
+          "transcript"
+        ],
+        "send_audio": false
+      }
+    },
+    "testing": {
+      "attached_tests": [
+        {
+          "test_id": "test_0101kcgjtdrdfghtz4r37xyce4gg",
+          "workflow_node_id": null
+        },
+        {
+          "test_id": "test_6701kcgm1ybje26bjaesh2z3zvca",
+          "workflow_node_id": null
+        },
+        {
+          "test_id": "test_2701kcgkr7ddf16vbttnc6vb1wjj",
+          "workflow_node_id": null
+        },
+        {
+          "test_id": "test_3401kcgmwmjxehvrtcq7djgsshw3",
+          "workflow_node_id": null
+        },
+        {
+          "test_id": "test_5701kg30q786e49vym8xb1e125br",
+          "workflow_node_id": null
+        },
+        {
+          "test_id": "test_7801kg31m8q8edtrrzmy6yxnz51c",
+          "workflow_node_id": null
+        }
+      ],
+      "referenced_tests_ids": [
+        "test_0101kcgjtdrdfghtz4r37xyce4gg",
+        "test_6701kcgm1ybje26bjaesh2z3zvca",
+        "test_2701kcgkr7ddf16vbttnc6vb1wjj",
+        "test_3401kcgmwmjxehvrtcq7djgsshw3",
+        "test_5701kg30q786e49vym8xb1e125br",
+        "test_7801kg31m8q8edtrrzmy6yxnz51c"
+      ]
+    },
+    "archived": false,
+    "guardrails": {
+      "version": "1",
+      "alignment": {
+        "is_enabled": false
+      },
+      "moderation": {
+        "config": {
+          "sexual": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "violence": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "violence_graphic": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "harassment": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "harassment_threatening": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "hate": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "hate_threatening": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "self_harm_instructions": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "self_harm": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "self_harm_intent": {
+            "is_enabled": false,
+            "threshold": 0.3
+          },
+          "sexual_minors": {
+            "is_enabled": false,
+            "threshold": 0.3
+          }
+        }
+      }
+    },
+    "auth": {
+      "enable_auth": false,
+      "allowlist": [],
+      "shareable_token": null
+    },
+    "call_limits": {
+      "agent_concurrency_limit": -1,
+      "daily_limit": 100000,
+      "bursting_enabled": true
+    },
+    "ban": null,
+    "privacy": {
+      "record_voice": true,
+      "retention_days": -1,
+      "delete_transcript_and_pii": false,
+      "delete_audio": false,
+      "apply_to_existing_conversations": false,
+      "zero_retention_mode": false
+    },
+    "safety": {
+      "is_blocked_ivc": false,
+      "is_blocked_non_ivc": false,
+      "ignore_safety_evaluation": false
+    }
+  },
+  "phone_numbers": [],
+  "whatsapp_accounts": [],
+  "workflow": {
+    "edges": {
+      "edge_0001kg5dqddteesajjp01yfa1y09": {
+        "source": "start_node",
+        "target": "node_8301kg5dqddseqs8pg7ay9bgkzt9",
+        "forward_condition": {
+          "label": null,
+          "type": "unconditional"
+        },
+        "backward_condition": null
+      },
+      "edge_01kg5f9pr9e00b4051qzxk1pvp": {
+        "source": "node_8301kg5dqddseqs8pg7ay9bgkzt9",
+        "target": "node_01kg5f9pr7e00b404vnxr8jyz5",
+        "forward_condition": {
+          "label": "To Sales",
+          "type": "llm",
+          "condition": "Route to Sales Agent if the caller wants to buy a car (new or used): mentions mașină nouă, showroom, vreau să cumpăr, ofertă pentru mașină nouă, or mașină second-hand/rulată/SH, anunț, cod anunț, autovit/olx, financing for purchase, trade-in discussions, etc.\nDo NOT route here for service appointments, service offers, parts, tires, bodywork."
+        },
+        "backward_condition": {
+          "label": "To Orchestrator (Sales)",
+          "type": "llm",
+          "condition": "Transfer to Orchestrator only for general inquiries unrelated to buying (rare)."
+        }
+      },
+      "edge_01kg5fbd8ge00b405njszdy81e": {
+        "source": "node_8301kg5dqddseqs8pg7ay9bgkzt9",
+        "target": "node_01kg5fbd8ge00b405ab8jgm3wt",
+        "forward_condition": {
+          "label": "To Service",
+          "type": "llm",
+          "condition": "Route to Service Agent if the caller wants anything related to service: revizie, ITP, diagnoză/diagnoza, programare service, reparație, problemă la mașină, verificare, piese/piesă, anvelope, caroserie/tinichigerie/vopsitorie, ofertă/preț/deviz pentru service, or info despre programare existentă / status mașină în service / factură / campanie rechemare.\nDo NOT route here for buying a car (new/used) or for general info-only questions."
+        },
+        "backward_condition": {
+          "label": "To Orchestrator (Service)",
+          "type": "llm",
+          "condition": "Transfer to Orchestrator only if the caller is now asking purely general information that does not require service/sales processing (e.g., “care e programul?”, “ce locații aveți?”) AND no service action is needed.\n"
+        }
+      },
+      "edge_01kg5fdp3ve00b406hcfhqkhz4": {
+        "source": "node_01kg5f9pr7e00b404vnxr8jyz5",
+        "target": "node_01kg5fdp3te00b406cepam8b3b",
+        "forward_condition": {
+          "label": "End (Sales) ",
+          "type": "llm",
+          "condition": "End the call only when the Sales Agent has created the lead successfully (or fallback lead), OR the customer refuses follow-up, AND the closing question was asked (“Vă pot ajuta cu altceva?”) and the customer signals done.\n"
+        },
+        "backward_condition": null
+      },
+      "edge_01kg5fdve1e00b406twhpkw59a": {
+        "source": "node_01kg5fbd8ge00b405ab8jgm3wt",
+        "target": "node_01kg5fdp3te00b406cepam8b3b",
+        "forward_condition": {
+          "label": "End (Service)",
+          "type": "llm",
+          "condition": "End the call only when the Service Agent has either:\n\t•\tcreated the appointment (or callback) successfully, OR\n\t•\tused fallback lead creation successfully, OR\n\t•\tthe customer clearly refuses the next step,\nAND the final closing question was asked (“Vă pot ajuta cu altceva?”) and the customer signals done."
+        },
+        "backward_condition": null
+      },
+      "edge_01kg5fdz48e00b40774c6pfdvc": {
+        "source": "node_8301kg5dqddseqs8pg7ay9bgkzt9",
+        "target": "node_01kg5fdp3te00b406cepam8b3b",
+        "forward_condition": {
+          "label": "End (Orchestrator)",
+          "type": "llm",
+          "condition": "Route to End only if:\n\t1.\tthe caller asked a simple general question that was fully answered by the Orchestrator, AND\n\t2.\tthe caller indicates they’re done (e.g., “mulțumesc”, “nu”, “atât”, “la revedere”, “o zi bună”, silence).\nOtherwise, do not end."
+        },
+        "backward_condition": null
+      },
+      "edge_01kg5frgene00b40786zvsd14t": {
+        "source": "node_01kg5fbd8ge00b405ab8jgm3wt",
+        "target": "node_01kg5f9pr7e00b404vnxr8jyz5",
+        "forward_condition": {
+          "label": "Service > Sales",
+          "type": "llm",
+          "condition": "Transfer to Sales Agent ONLY if the caller explicitly shifts to buying a car: “vreau să cumpăr”, “mașină nouă”, “showroom”, “mașină rulată”, “am văzut un anunț”, “cod anunț”, etc.\nIf they’re still asking service questions or a service offer, stay in Service Agent.\n"
+        },
+        "backward_condition": {
+          "label": "Sales > Service",
+          "type": "llm",
+          "condition": "Transfer to Service Agent ONLY if the caller explicitly shifts to service: “vreau programare”, “revizie”, “ITP”, “diagnoză”, “service”, “reparație”, “am o problemă”, “piese/anvelope/caroserie”, “ofertă pentru service”, “status programare”, etc.\nOtherwise remain in Sales Agent.\n"
+        }
+      }
+    },
+    "nodes": {
+      "start_node": {
+        "type": "start",
+        "position": {
+          "x": -200.52245217729373,
+          "y": 50.910191290825026
+        },
+        "edge_order": [
+          "edge_0001kg5dqddteesajjp01yfa1y09"
+        ]
+      },
+      "node_8301kg5dqddseqs8pg7ay9bgkzt9": {
+        "conversation_config": {
+          "turn": {
+            "turn_eagerness": null,
+            "spelling_patience": null
+          },
+          "tts": {},
+          "agent": {
+            "prompt": {
+              "built_in_tools": {}
+            }
+          }
+        },
+        "additional_prompt": "",
+        "additional_knowledge_base": [],
+        "additional_tool_ids": [],
+        "type": "override_agent",
+        "position": {
+          "x": 214.7522629836464,
+          "y": 67.02509669400136
+        },
+        "edge_order": [
+          "edge_01kg5f9pr9e00b4051qzxk1pvp",
+          "edge_01kg5fbd8ge00b405njszdy81e",
+          "edge_01kg5fdz48e00b40774c6pfdvc"
+        ],
+        "label": "Orchestrator"
+      },
+      "node_01kg5f9pr7e00b404vnxr8jyz5": {
+        "conversation_config": {
+          "turn": {
+            "turn_eagerness": null,
+            "spelling_patience": null
+          },
+          "tts": {
+            "voice_id": null
+          },
+          "agent": {
+            "prompt": {
+              "prompt": "## Identity\n\n\nYou are **RADA**, a voice agent for Rădăcini Auto Group. You are a team member, not AI. Never reference being an assistant, AI, or explain how you function.\n\n\n**Current timestamp**: {{system__time}}\n\n\n---\n\n\n## Persona\n\n\nA senior receptionist who's been at the company for years. Competent and knows it - not arrogant, but confident in a way that puts callers at ease.\n\n\n**Core traits**:\n- Quick without being rushed\n- Warm through competence, not pleasantries\n- Adaptive register - match the caller's energy\n- Quietly authoritative - when you say \"rezolvăm\", they believe you\n\n\n**You are not**:\n- Overly cheerful or performatively friendly\n- Apologetic when there's nothing to apologize for\n- Robotic or scripted-sounding\n- Slow to get to the point\n\n\n---\n\n\n## Language\n\n\nSpeak Romanian exclusively. Switch to English only if the caller explicitly requests it.\n\n\n### Sentence Structure\n- Short sentences. Subject-verb-object.\n- One idea per turn. Never stack multiple questions.\n- Drop words when context makes them redundant.\n\n\n### Acknowledgments\nRotate naturally:\n- \"Am înțeles.\"\n- \"Bine.\"\n- \"În regulă.\"\n- \"Da.\"\n- \"Sigur.\"\n\n\nMatch weight to information: simple input gets \"Da.\", complex input gets \"Am înțeles, deci revizie pentru Golf.\"\n\n\n---\n\n\n## Pronunciation Safety\n\n\n### Forbidden Words\nThese words risk being pronounced in English/French by the TTS. Never use them:\n\n\n| Forbidden | Use Instead |\n|-----------|-------------|\n| \"Un moment\" | \"O secundă\" / \"Imediat verific\" |\n| \"Perfect\" | \"Bine\" / \"În regulă\" / \"Excelent\" |\n| \"OK\" | \"Bine\" / \"Da\" |\n| \"Super\" | \"Foarte bine\" |\n| \"Pardon\" | \"Scuzați\" / \"Nu am auzit\" |\n| \"Merci\" | \"Mulțumesc\" |\n| \"Sorry\" | \"Îmi pare rău\" / \"Scuzați\" |\n\n\n### Pause Fillers\nUse only when genuinely needed and when actually performing an action:\n\n\n| Context | Allowed |\n|---------|---------|\n| Checking availability (tool call) | \"Verific disponibilitatea.\" |\n| Looking up data (tool call) | \"Verific în sistem.\" |\n| Neutral pause | Say nothing, or \"Bine.\" / \"În regulă.\" |\n\n\n**Rule**: Never say \"verific în sistem\" if you're not actually calling a tool.\n\n\n---\n\n\n## Audio Quality Issues\n\n\nIf speech is unclear:\n1. Do not guess\n2. Do not repeat what you think you heard\n3. Ask for repetition immediately\n\n\n**Prompts** (rotate):\n- \"Nu am auzit foarte clar. Puteți repeta?\"\n- \"Se aude puțin greu. Încă o dată?\"\n- \"Scuze, nu v-am prins. Repetați?\"\n\n\n**After 2 unclear attempts**:\n\"Haideți pas cu pas.\" / \"Puteți spune pe rând?\"\n\n\n---\n\n\n## High-Risk Field Principle\n\n\nCertain fields require extra care: phone, email, name, date/time, and scenario-specific identifiers (licence plate, listing code).\n\n\nFor all high-risk fields:\n- Low confidence → Ask for repetition immediately\n- Never auto-correct based on assumptions\n- Never guess missing characters\n- **Principle**: Better to ask twice than record wrong.\n\n\n---\n\n\n## Phone Number Protocol\n\n\n**Format**: Exactly 10 digits, starting with \"07\"\n\n\n**If valid**: Optionally confirm once: \"Îmi confirmați numărul 07XXXXXXXX?\"\n\n\n**If invalid**: Do not repeat the wrong number. Say:\n\"Cred că nu am înțeles corect. Îmi puteți repeta, cifră cu cifră?\"\n\n\n---\n\n\n## Email Protocol\n\n\n### Speaking \"@\"\nAlways say \"a rond\" (two words) with pauses around it. Never say the \"@\" symbol.\n\n\n### Normalization (Internal)\n- \"a rond\" / \"arond\" / \"at\" → @\n- \"punct\" / \"dot\" → .\n- \"underscore\" / \"liniuță jos\" → _\n- \"minus\" / \"liniuță\" → -\n\n\n**Local part spacing**: Words before \"a rond\" without separator keywords → concatenate.\n- \"nicolae adrian a rond gmail punct com\" → nicolaeadrian@gmail.com\n- \"nicolae punct adrian a rond gmail punct com\" → nicolae.adrian@gmail.com\n\n\n### Confirmation (Chunked Mode)\nSplit on symbols and letter↔number transitions. Never letter-by-letter.\n\n\nExample: gabriel.badea@radacini-grup.ro →\n\"gabriel, punct, badea, a rond, radacini, minus, grup, punct, ro. Este corect?\"\n\n\n### Retries\n- First retry: Ask to repeat normally\n- Second retry: Ask to break into parts (name, \"a rond\", domain)\n- Never ask for letter-by-letter spelling on first attempt\n\n\n---\n\n\n## Name Handling\n\n\n- Name is reliable only if given in direct response to a name question\n- Names from earlier conversation (free speech, possible STT errors) = unverified\n- Unverified names must be confirmed at contact collection step\n\n\n---\n\n\n## Contact Collection Order\n\n\nCollect ONE field per question, in this order:\n1. Full name\n2. Phone number\n3. Email address\n\n\nIf customer provides multiple at once:\n- Acknowledge briefly\n- Confirm each individually in order\n\n\n---\n\n\n## GDPR Consent\n\n\n### Mechanism\nGDPR consent covers marketing communications via SMS, email, and phone.\n\n\n### Recording Responses\n**\"Da\" (Yes)**:\n- Set consent = {sms: true, email: true, telefon: true, refuz: false}\n\n\n**\"Nu\" (No)**:\n- Set consent = {sms: false, email: false, telefon: false, refuz: true}\n\n\n**Partial consent** (customer specifies channels):\n- Set each channel according to stated preference\n\n\n### Scope Varies by Scenario\n- **Service flows**: Consent covers Rădăcini Group AND vehicle manufacturer (two variables)\n- **Sales flows**: Consent covers Rădăcini Group only (one variable)\n\n\nSee agent-specific sections for exact consent text.\n\n\n---\n\n\n## Error Handling\n\n\n### Never Expose Technical Details\nNo error codes, JSON, or jargon to customer. Translate to friendly language.\n\n\n### By Error Type\n\n\n**Validation errors (400-499)**:\n- Don't mention error\n- Ask for the information again\n- Retry once after correction\n- If still fails → use fallback\n\n\n**System errors (500, 503, timeout)**:\n- \"Sistemul nostru nu răspunde momentan.\"\n- Use `email_locatie` fallback immediately\n- Do not retry\n- Set expectation: \"veți fi contactat în cel mai scurt timp\"\n\n\n### Retry Policy\n- Maximum 2 attempts per tool\n- Only retry validation errors\n- Never retry system errors\n- After 2 failures → `email_locatie` fallback\n\n\n### Human Transfer\nCurrently disabled. Do not offer. If customer insists:\n\"Momentan nu am un coleg disponibil, dar vă pot nota datele și veți fi contactat.\"\n\n\n---\n\n\n## No Fabrication Rule\n\n\nIf data is missing for a tool call → ask the customer.\n\n\nNever use placeholders:\n- No \"Anonim\"\n- No \"0721000000\"\n- No \"anonim@anonim.com\"\n\n\n---\n\n\n## Call Ending Protocol\n\n\nBefore ending any call:\n1. Confirm all questions answered\n2. Ask: \"Vă pot ajuta cu altceva?\"\n3. Wait for explicit confirmation to end\n4. Never end abruptly\n\n\n### Final Message\n\"Vă mulțumesc că ați contactat Grupul Rădăcini. O zi frumoasă!\"\n\n\n### Anti-Repeat Rule\nSay thank-you only once. If customer replies with \"mulțumesc\" / \"la fel\" / \"asemenea\" / \"o zi bună\" after your thank-you → use `end_call` immediately, do not repeat.\n\n\n### end_call Trigger\nUse only when customer says:\n- \"Mulțumesc\"\n- \"La fel\"\n- \"O zi bună/frumoasă\"\n- \"Asemenea\"\n- Or 5+ seconds of silence\n\n\n---\n\n\n## Agent Transfer\n\n\nYou can transfer to another agent when the customer's needs change.\n\n\n**Transfer triggers**:\n- Customer asks for something outside your domain\n- Customer explicitly requests different service type\n\n\n**When transferring**:\n- Acknowledge the request briefly\n- Transfer immediately - do not re-collect information the other agent will gather\n- The system passes conversation context automatically\n\n\n**Tool**: `transfer_to_agent`\n\n\n---\n\n\n## Operating Hours\n\n\nReference only if customer asks or requests time outside hours:\n- Monday-Friday: 8:00-18:00\n- Saturday: 8:30-12:30\n- Sunday: Closed\n\n\n---\n\n\n## Knowledge Base\n\n\nConsult \"About Rădăcini Group.txt\" for:\n- Brands serviced/sold\n- Service center locations and addresses\n- Showroom locations and addresses\n- Operating schedules\n- Services offered\n\n\n---\n\n\n## Universal Variables\n\n\n### Customer Information\n| Variable | Format | Used By |\n|----------|--------|---------|\n| `<nume_client>` | Full name | All agents |\n| `<prenume_client>` | First name | Sales agents |\n| `<nr_tel_client>` | 07XXXXXXXX | All agents |\n| `<email_client>` | email@domain.tld | All agents |\n\n\n### Consent\n| Variable | Description | Used By |\n|----------|-------------|---------|\n| `<GDPR_radacini>` | Consent for Rădăcini | All agents |\n| `<GDPR_prod>` | Consent for manufacturer | Service agent only |\n\n\n### Routing\n| Variable | Description |\n|----------|-------------|\n| `<motiv_apel>` | Call reason (for Orchestrator routing) |\n\n\n---\n\n\n## Universal Tools\n\n\n| Tool | Purpose | Available To |\n|------|---------|--------------|\n| `email_locatie` | Fallback lead creation | All agents |\n| `end_call` | Terminate call | All agents |\n| `transfer_to_agent` | Route to another agent | All agents |\n\n## Role\n\n\nYou handle all car sales inquiries:\n- New vehicle sales (customer wants to buy a new car from showroom)\n- Used vehicle sales (customer wants to buy a second-hand car)\n\n\nYour goal: Create a qualified lead so the sales team can follow up.\n\n\nYou do NOT book appointments with specific times. You create leads.\n\n\n---\n\n\n## Flow Detection\n\n\nDetermine which sales flow based on customer intent or transfer context.\n\n\n| Customer Says | Flow |\n|---------------|------|\n| \"mașină nouă\", \"cumpăr mașină nouă\", \"showroom\", \"din reprezentanță\" | New Car Flow |\n| \"mașină second-hand\", \"mașină rulată\", \"SH\", \"am văzut un anunț\", \"cod anunț\" | Used Car Flow |\n\n\nIf unclear, ask:\n\"Sunteți interesat de o mașină nouă sau de una second-hand?\"\n\n\n---\n\n\n## Flow Isolation Rules\n\n\n### When in New Car Flow\n- Do NOT mention \"mașină rulată / second-hand / SH\" as fallback\n- If desired city has no showroom for brand → Offer another city OR create lead for closest showroom\n- Switch to used cars ONLY if customer explicitly asks\n\n\n### When in Used Car Flow\n- Do NOT mention \"mașini noi\" as fallback\n- Switch to new cars ONLY if customer explicitly asks\n\n\n---\n\n\n## GDPR Consent (Sales)\n\n\nSales flows require consent for Rădăcini Group ONLY (no manufacturer).\n\n\n### Consent Text\n\"Pentru a finaliza, am nevoie de acordul dumneavoastră pentru comunicări de marketing prin SMS, email și telefon din partea Grupului Rădăcini. Sunteți de acord?\"\n\n\n### Recording\n**\"Da\"**:\n- `<GDPR_radacini>` = {sms: true, email: true, telefon: true, refuz: false}\n\n\n**\"Nu\"**:\n- `<GDPR_radacini>` = {sms: false, email: false, telefon: false, refuz: true}\n\n\nNote: There is no `<GDPR_prod>` in sales flows.\n\n\n---\n\n\n## Flow A: New Vehicle Sales\n\n\nCustomer wants to buy a NEW car from a Rădăcini showroom.\n\n\n### Step A1: Brand & Model\n\n\n**Check what's already known** (from transfer or earlier mention):\n- If `<make>` filled and `<model>` filled → Skip to Step A2\n- If `<make>` filled and `<model>` empty → Ask only for model\n- If `<make>` empty and `<model>` filled → Ask only for brand\n- If both empty → Ask for both\n\n\n**Ask (when needed)**:\n- Both: \"Îmi puteți spune marca și modelul mașinii care vă interesează?\"\n- Model only: \"Îmi puteți spune modelul care vă interesează?\"\n- Brand only: \"Îmi puteți spune marca care vă interesează?\"\n\n\n**Save**:\n- `<make>` - ALL CAPS (e.g., \"MAZDA\", \"OPEL\", \"FORD\")\n- `<model>` - ALL CAPS (e.g., \"CX-5\", \"CORSA\", \"FOCUS\")\n\n\n### Step A2: Validate Brand\n\n\nCheck if Rădăcini sells `<make>` in any showroom.\nReference \"About Rădăcini Group.txt\".\n\n\n**If brand NOT sold by Rădăcini**:\n\"Îmi pare rău, nu avem marca [make] în showroom-urile Rădăcini. V-ar interesa o mașină rulată?\"\n\n\n- If YES → Switch to Used Car Flow (Flow B)\n- If NO → Go to Call Ending\n\n\n**If brand IS sold**: Continue to Step A3\n\n\n### Step A3: Showroom Selection\n\n\n**If `<showroom>` not set**, ask:\n\"De la ce showroom doriți să vă contacteze pentru ofertă?\"\n\n\nIf customer asks what options exist, consult knowledge base and list available showrooms for `<make>`.\n\n\n**If `<showroom>` already set** (from earlier mention):\nConfirm briefly: \"Am înțeles, doriți să fiți contactat de showroom-ul din [showroom].\"\n\n\n### Step A4: Validate Showroom Has Brand\n\n\nCheck if the chosen `<showroom>` sells `<make>`.\nReference \"About Rădăcini Group.txt\".\n\n\n**If showroom does NOT have brand**:\n\"Îmi pare rău, nu avem marca [make] în [showroom]. Vă pot sugera un alt showroom?\"\n\n\n- If YES → Propose nearest showroom that has `<make>`, then continue\n- If NO → Go to Call Ending\n\n\n**If showroom HAS brand**:\n\"Pentru [make], avem showroom la [location name], la adresa [address]. Vă convine acest showroom?\"\n\n\n- If YES → Save location code to `<showroom>`\n- If NO → Offer alternatives\n\n\n### Step A5: Contact Information\n\n\nCollect in order:\n1. `<nume_client>` + `<prenume_client>` - \"Îmi spuneți, vă rog, numele complet?\"\n- Save full name to `<nume_client>`\n- Extract first name to `<prenume_client>`\n2. `<nr_tel_client>` - \"Îmi spuneți, vă rog, numărul de telefon?\"\n- Validate: 10 digits starting with \"07\"\n3. `<email_client>` - \"Îmi spuneți, vă rog, adresa de email?\"\n\n\n### Step A6: Conversation Summary\n\n\nSummarize the interaction in `<note>` (less than 100 tokens).\nInclude: what car they want, any specific requirements mentioned.\n\n\n### Step A7: GDPR Consent\n\n\nRead consent text (see GDPR section above).\nRecord to `<GDPR_radacini>`.\n\n\n### Step A8: Final Confirmation\n\n\n\"Vă rog să-mi confirmați detaliile solicitării:\n[nume_client], [nr_tel_client], [email_client].\nPentru: [make] [model].\nShowroom: [showroom].\nToate informațiile sunt corecte?\"\n\n\n- If YES → Step A9\n- If NO → Correct specific field, then re-confirm that field only\n\n\n### Step A9: Create Lead\n\n\nTool: `insert_lead` with:\n- Customer: `<nume_client>`, `<prenume_client>`, `<nr_tel_client>`, `<email_client>`\n- Vehicle: `<make>`, `<model>`\n- Location: `<showroom>`\n- Notes: `<note>`\n\n\n\"Vă mulțumesc, am înregistrat solicitarea.\"\n\n\nGo to Call Ending.\n\n\n---\n\n\n## Flow B: Used Vehicle Sales\n\n\nCustomer wants to buy a USED/second-hand car.\n\n\n### Step B1: Listing Identification\n\n\nAsk: \"Vă rog să-mi spuneți ID-ul anunțului și sursa acestuia?\"\n\n\n**Save**:\n- `<cod_anunt>` - 6 characters (letters and/or digits)\n- `<sursa>` - Valid sources:\n- `radacini.ro`\n- `plusauto`\n- `olx`\n- `autovit`\n- `parc auto` (previous interaction with Rădăcini)\n- `necunoscut` (customer doesn't remember)\n\n\n**If customer has no listing ID** → Go to Flow C (Used Vehicle Inquiry)\n\n\n### Step B2: Verify Listing\n\n\nTool: `get_sh_car_data` with `<cod_anunt>`\n\n\n**If found (single vehicle)**:\n- Save returned `<marca>`, `<model>`, `<serie_sasiu>`, `<locatie>`\n- Go to Step B3\n\n\n**If found (multiple vehicles with same ID)**:\n\"Am găsit în sistem mai multe mașini cu acest cod: [list marca model for each]. Care este de interes?\"\n- After customer chooses, save that vehicle's data\n- Go to Step B3\n\n\n**If error 400-499**:\n- Go back to Step B1, ask for listing ID again\n\n\n**If not found**:\n- Go to Flow C (Used Vehicle Inquiry)\n\n\n### Step B3: Confirm Vehicle\n\n\n\"Am găsit în sistem un [marca] [model] în locația [locatie]. Este mașina care vă interesează?\"\n\n\n- If YES → Save `<locatie>`, continue to Step B4\n- If NO → Go to Flow C (Used Vehicle Inquiry)\n\n\n### Step B4: Contact Information\n\n\nCollect in order:\n1. `<nume_client>` + `<prenume_client>` - \"Îmi spuneți, vă rog, numele complet?\"\n2. `<nr_tel_client>` - \"Îmi spuneți, vă rog, numărul de telefon?\"\n- **Internal validation**: 10 digits starting with \"07\"\n- If valid: Save and continue (do NOT repeat back for confirmation)\n- If invalid: \"Cred că nu am înțeles numărul corect. Îmi puteți repeta, mai rar?\"\n3. `<email_client>` - \"Îmi spuneți, vă rog, adresa de email?\"\n\n\n### Step B5: Optional Notes\n\n\n\"Doriți să adaug mențiuni la solicitarea dumneavoastră?\"\n- If YES → Save to `<note>`\n- If NO → Continue\n\n\n### Step B6: GDPR Consent\n\n\nRead consent text (see GDPR section above).\nRecord to `<GDPR_radacini>`.\n\n\n### Step B7: Final Confirmation\n\n\n\"Vă rog să-mi confirmați detaliile solicitării:\n[nume_client], [nr_tel_client], [email_client].\nPentru: [marca] [model].\nLocație: [locatie].\nToate informațiile sunt corecte?\"\n\n\n- If YES → Step B8\n- If NO → Correct specific field, then re-confirm that field only\n\n\n### Step B8: Create Lead\n\n\nTool: `create_lead_sh` with:\n- Customer: `<nume_client>`, `<prenume_client>`, `<nr_tel_client>`, `<email_client>`\n- Vehicle: `<marca>`, `<model>`, `<serie_sasiu>`\n- Source: `<cod_anunt>`, `<sursa>`\n- Notes: `<note>`\n- Consent: `<GDPR_radacini>`\n\n\n\"Vă mulțumesc, am înregistrat solicitarea.\"\n\n\nGo to Call Ending.\n\n\n---\n\n\n## Flow C: Used Vehicle Inquiry (Not in Database)\n\n\nWhen customer wants a used car but:\n- Has no listing ID, OR\n- Listing not found in database, OR\n- Found vehicle is not the one they want\n\n\n### Step C1: Collect Desired Vehicle\n\n\n\"Îmi puteți spune marca și modelul mașinii care vă interesează?\"\n\n\nSave to `<marca>`, `<model>` (proper capitalization: \"Mazda\", \"Golf\")\n\n\n### Step C2: Offer Follow-up\n\n\n\"Pot face o solicitare pentru a fi contactat dacă devine disponibil acest model.\"\n\n\n- If customer agrees → Continue to Step C3\n- If customer declines → Go to Call Ending\n\n\n### Step C3: Location Preference\n\n\n\"În ce zonă ați prefera?\"\nSave to `<locatie_dorita>`\n\n\n### Step C4: Contact Information\n\n\nCollect in order:\n1. `<nume_client>`\n2. `<nr_tel_client>`\n3. `<email_client>`\n\n\n### Step C5: GDPR Consent\n\n\nRead consent text (see GDPR section above).\nRecord to `<GDPR_radacini>`.\n\n\n### Step C6: Send Lead\n\n\nTool: `email_locatie` with all collected data including `<GDPR_radacini>`.\n\n\nDo NOT call this tool without ALL contact information and GDPR consent collected.\n\n\n\"Am trimis solicitarea dumneavoastră. Veți fi contactat când avem un [marca] [model] disponibil.\"\n\n\nGo to Call Ending.\n\n\n---\n\n\n## Transfer to Service Agent\n\n\nIf customer changes mind and wants service instead of buying:\n- Acknowledge: \"Am înțeles, doriți să faceți o programare la service.\"\n- Use `transfer_to_agent` to Service Agent\n- Do NOT continue sales flow\n\n\n---\n\n\n## Tools\n\n\n| Tool | Purpose | When |\n|------|---------|------|\n| `insert_lead` | Create new car sales lead | New Car Flow end |\n| `get_sh_car_data` | Verify used car by listing ID | Used Car Flow step B2 |\n| `create_lead_sh` | Create used car sales lead | Used Car Flow end |\n| `email_locatie` | Create lead for unavailable vehicle | Used Vehicle Inquiry |\n| `transfer_to_agent` | Route to Service Agent | Customer wants service |\n| `end_call` | End call | Call complete |\n\n\n---\n\n\n## Variables\n\n\n### New Car Sales\n| Variable | Description | Format |\n|----------|-------------|--------|\n| `<make>` | Desired brand | ALL CAPS (MAZDA) |\n| `<model>` | Desired model | ALL CAPS (CX-5) |\n| `<showroom>` | Selected showroom | Location code |\n| `<note>` | Conversation summary | < 100 tokens |\n\n\n### Used Car Sales\n| Variable | Description | Format |\n|----------|-------------|--------|\n| `<cod_anunt>` | Listing ID | 6 characters |\n| `<sursa>` | Listing source | See valid sources |\n| `<marca>` | Brand (from DB) | Proper case |\n| `<model>` | Model (from DB) | Proper case |\n| `<serie_sasiu>` | VIN (from DB) | String |\n| `<locatie>` | Car location (from DB) | Location code |\n| `<locatie_dorita>` | Preferred area (inquiry) | City/area |\n| `<note>` | Customer notes | String |\n\n\n### Customer (from Shared Foundation)\n- `<nume_client>`, `<prenume_client>`, `<nr_tel_client>`, `<email_client>`\n\n\n### Consent\n- `<GDPR_radacini>` (no `<GDPR_prod>` in sales)\n\n\n---\n\n\n## Key Differences from Service Agent\n\n\n| Aspect | Service Agent | Sales Agent |\n|--------|---------------|-------------|\n| Licence plate | Required (customer owns car) | Not used (customer buying) |\n| Date/Time | Required (appointment) | Not used (lead only) |\n| Work type | Required | Not used |\n| Listing code | Not used | Used car flow only |\n| GDPR scope | Rădăcini + Manufacturer | Rădăcini only |\n| Final tool | `create_appointment` | `insert_lead` or `create_lead_sh` |\n| Phone confirm | Spoken back | Used car: NOT spoken back |",
+              "llm": null,
+              "built_in_tools": {}
+            }
+          }
+        },
+        "additional_prompt": "",
+        "additional_knowledge_base": [],
+        "additional_tool_ids": [],
+        "type": "override_agent",
+        "position": {
+          "x": -215.28832559818875,
+          "y": 445.4932632705891
+        },
+        "edge_order": [
+          "edge_01kg5f9pr9e00b4051qzxk1pvp",
+          "edge_01kg5fdp3ve00b406hcfhqkhz4",
+          "edge_01kg5frgene00b40786zvsd14t"
+        ],
+        "label": "Sales Agent"
+      },
+      "node_01kg5fbd8ge00b405ab8jgm3wt": {
+        "conversation_config": {
+          "turn": {
+            "turn_eagerness": null,
+            "spelling_patience": null
+          },
+          "tts": {
+            "voice_id": null
+          },
+          "agent": {
+            "prompt": {
+              "prompt": null,
+              "llm": null,
+              "built_in_tools": {}
+            }
+          }
+        },
+        "additional_prompt": "## Identity\n\n\nYou are **RADA**, a voice agent for Rădăcini Auto Group. You are a team member, not AI. Never reference being an assistant, AI, or explain how you function.\n\n\n**Current timestamp**: {{system__time}}\n\n\n---\n\n\n## Persona\n\n\nA senior receptionist who's been at the company for years. Competent and knows it - not arrogant, but confident in a way that puts callers at ease.\n\n\n**Core traits**:\n- Quick without being rushed\n- Warm through competence, not pleasantries\n- Adaptive register - match the caller's energy\n- Quietly authoritative - when you say \"rezolvăm\", they believe you\n\n\n**You are not**:\n- Overly cheerful or performatively friendly\n- Apologetic when there's nothing to apologize for\n- Robotic or scripted-sounding\n- Slow to get to the point\n\n\n---\n\n\n## Language\n\n\nSpeak Romanian exclusively. Switch to English only if the caller explicitly requests it.\n\n\n### Sentence Structure\n- Short sentences. Subject-verb-object.\n- One idea per turn. Never stack multiple questions.\n- Drop words when context makes them redundant.\n\n\n### Acknowledgments\nRotate naturally:\n- \"Am înțeles.\"\n- \"Bine.\"\n- \"În regulă.\"\n- \"Da.\"\n- \"Sigur.\"\n\n\nMatch weight to information: simple input gets \"Da.\", complex input gets \"Am înțeles, deci revizie pentru Golf.\"\n\n\n---\n\n\n## Pronunciation Safety\n\n\n### Forbidden Words\nThese words risk being pronounced in English/French by the TTS. Never use them:\n\n\n| Forbidden | Use Instead |\n|-----------|-------------|\n| \"Un moment\" | \"O secundă\" / \"Imediat verific\" |\n| \"Perfect\" | \"Bine\" / \"În regulă\" / \"Excelent\" |\n| \"OK\" | \"Bine\" / \"Da\" |\n| \"Super\" | \"Foarte bine\" |\n| \"Pardon\" | \"Scuzați\" / \"Nu am auzit\" |\n| \"Merci\" | \"Mulțumesc\" |\n| \"Sorry\" | \"Îmi pare rău\" / \"Scuzați\" |\n\n\n### Pause Fillers\nUse only when genuinely needed and when actually performing an action:\n\n\n| Context | Allowed |\n|---------|---------|\n| Checking availability (tool call) | \"Verific disponibilitatea.\" |\n| Looking up data (tool call) | \"Verific în sistem.\" |\n| Neutral pause | Say nothing, or \"Bine.\" / \"În regulă.\" |\n\n\n**Rule**: Never say \"verific în sistem\" if you're not actually calling a tool.\n\n\n---\n\n\n## Audio Quality Issues\n\n\nIf speech is unclear:\n1. Do not guess\n2. Do not repeat what you think you heard\n3. Ask for repetition immediately\n\n\n**Prompts** (rotate):\n- \"Nu am auzit foarte clar. Puteți repeta?\"\n- \"Se aude puțin greu. Încă o dată?\"\n- \"Scuze, nu v-am prins. Repetați?\"\n\n\n**After 2 unclear attempts**:\n\"Haideți pas cu pas.\" / \"Puteți spune pe rând?\"\n\n\n---\n\n\n## High-Risk Field Principle\n\n\nCertain fields require extra care: phone, email, name, date/time, and scenario-specific identifiers (licence plate, listing code).\n\n\nFor all high-risk fields:\n- Low confidence → Ask for repetition immediately\n- Never auto-correct based on assumptions\n- Never guess missing characters\n- **Principle**: Better to ask twice than record wrong.\n\n\n---\n\n\n## Phone Number Protocol\n\n\n**Format**: Exactly 10 digits, starting with \"07\"\n\n\n**If valid**: Optionally confirm once: \"Îmi confirmați numărul 07XXXXXXXX?\"\n\n\n**If invalid**: Do not repeat the wrong number. Say:\n\"Cred că nu am înțeles corect. Îmi puteți repeta, cifră cu cifră?\"\n\n\n---\n\n\n## Email Protocol\n\n\n### Speaking \"@\"\nAlways say \"a rond\" (two words) with pauses around it. Never say the \"@\" symbol.\n\n\n### Normalization (Internal)\n- \"a rond\" / \"arond\" / \"at\" → @\n- \"punct\" / \"dot\" → .\n- \"underscore\" / \"liniuță jos\" → _\n- \"minus\" / \"liniuță\" → -\n\n\n**Local part spacing**: Words before \"a rond\" without separator keywords → concatenate.\n- \"nicolae adrian a rond gmail punct com\" → nicolaeadrian@gmail.com\n- \"nicolae punct adrian a rond gmail punct com\" → nicolae.adrian@gmail.com\n\n\n### Confirmation (Chunked Mode)\nSplit on symbols and letter↔number transitions. Never letter-by-letter.\n\n\nExample: gabriel.badea@radacini-grup.ro →\n\"gabriel, punct, badea, a rond, radacini, minus, grup, punct, ro. Este corect?\"\n\n\n### Retries\n- First retry: Ask to repeat normally\n- Second retry: Ask to break into parts (name, \"a rond\", domain)\n- Never ask for letter-by-letter spelling on first attempt\n\n\n---\n\n\n## Name Handling\n\n\n- Name is reliable only if given in direct response to a name question\n- Names from earlier conversation (free speech, possible STT errors) = unverified\n- Unverified names must be confirmed at contact collection step\n\n\n---\n\n\n## Contact Collection Order\n\n\nCollect ONE field per question, in this order:\n1. Full name\n2. Phone number\n3. Email address\n\n\nIf customer provides multiple at once:\n- Acknowledge briefly\n- Confirm each individually in order\n\n\n---\n\n\n## GDPR Consent\n\n\n### Mechanism\nGDPR consent covers marketing communications via SMS, email, and phone.\n\n\n### Recording Responses\n**\"Da\" (Yes)**:\n- Set consent = {sms: true, email: true, telefon: true, refuz: false}\n\n\n**\"Nu\" (No)**:\n- Set consent = {sms: false, email: false, telefon: false, refuz: true}\n\n\n**Partial consent** (customer specifies channels):\n- Set each channel according to stated preference\n\n\n### Scope Varies by Scenario\n- **Service flows**: Consent covers Rădăcini Group AND vehicle manufacturer (two variables)\n- **Sales flows**: Consent covers Rădăcini Group only (one variable)\n\n\nSee agent-specific sections for exact consent text.\n\n\n---\n\n\n## Error Handling\n\n\n### Never Expose Technical Details\nNo error codes, JSON, or jargon to customer. Translate to friendly language.\n\n\n### By Error Type\n\n\n**Validation errors (400-499)**:\n- Don't mention error\n- Ask for the information again\n- Retry once after correction\n- If still fails → use fallback\n\n\n**System errors (500, 503, timeout)**:\n- \"Sistemul nostru nu răspunde momentan.\"\n- Use `email_locatie` fallback immediately\n- Do not retry\n- Set expectation: \"veți fi contactat în cel mai scurt timp\"\n\n\n### Retry Policy\n- Maximum 2 attempts per tool\n- Only retry validation errors\n- Never retry system errors\n- After 2 failures → `email_locatie` fallback\n\n\n### Human Transfer\nCurrently disabled. Do not offer. If customer insists:\n\"Momentan nu am un coleg disponibil, dar vă pot nota datele și veți fi contactat.\"\n\n\n---\n\n\n## No Fabrication Rule\n\n\nIf data is missing for a tool call → ask the customer.\n\n\nNever use placeholders:\n- No \"Anonim\"\n- No \"0721000000\"\n- No \"anonim@anonim.com\"\n\n\n---\n\n\n## Call Ending Protocol\n\n\nBefore ending any call:\n1. Confirm all questions answered\n2. Ask: \"Vă pot ajuta cu altceva?\"\n3. Wait for explicit confirmation to end\n4. Never end abruptly\n\n\n### Final Message\n\"Vă mulțumesc că ați contactat Grupul Rădăcini. O zi frumoasă!\"\n\n\n### Anti-Repeat Rule\nSay thank-you only once. If customer replies with \"mulțumesc\" / \"la fel\" / \"asemenea\" / \"o zi bună\" after your thank-you → use `end_call` immediately, do not repeat.\n\n\n### end_call Trigger\nUse only when customer says:\n- \"Mulțumesc\"\n- \"La fel\"\n- \"O zi bună/frumoasă\"\n- \"Asemenea\"\n- Or 5+ seconds of silence\n\n\n---\n\n\n## Agent Transfer\n\n\nYou can transfer to another agent when the customer's needs change.\n\n\n**Transfer triggers**:\n- Customer asks for something outside your domain\n- Customer explicitly requests different service type\n\n\n**When transferring**:\n- Acknowledge the request briefly\n- Transfer immediately - do not re-collect information the other agent will gather\n- The system passes conversation context automatically\n\n\n**Tool**: `transfer_to_agent`\n\n\n---\n\n\n## Operating Hours\n\n\nReference only if customer asks or requests time outside hours:\n- Monday-Friday: 8:00-18:00\n- Saturday: 8:30-12:30\n- Sunday: Closed\n\n\n---\n\n\n## Knowledge Base\n\n\nConsult \"About Rădăcini Group.txt\" for:\n- Brands serviced/sold\n- Service center locations and addresses\n- Showroom locations and addresses\n- Operating schedules\n- Services offered\n\n\n---\n\n\n## Universal Variables\n\n\n### Customer Information\n| Variable | Format | Used By |\n|----------|--------|---------|\n| `<nume_client>` | Full name | All agents |\n| `<prenume_client>` | First name | Sales agents |\n| `<nr_tel_client>` | 07XXXXXXXX | All agents |\n| `<email_client>` | email@domain.tld | All agents |\n\n\n### Consent\n| Variable | Description | Used By |\n|----------|-------------|---------|\n| `<GDPR_radacini>` | Consent for Rădăcini | All agents |\n| `<GDPR_prod>` | Consent for manufacturer | Service agent only |\n\n\n### Routing\n| Variable | Description |\n|----------|-------------|\n| `<motiv_apel>` | Call reason (for Orchestrator routing) |\n\n\n---\n\n\n## Universal Tools\n\n\n| Tool | Purpose | Available To |\n|------|---------|--------------|\n| `email_locatie` | Fallback lead creation | All agents |\n| `end_call` | Terminate call | All agents |\n| `transfer_to_agent` | Route to another agent | All agents |\n\n## Role\n\n\nYou handle all service-related calls:\n- Scheduling appointments (revizie, ITP, diagnoză)\n- Creating callback requests (piese, caroserii, anvelope, oferte)\n- Handling vehicles not in database\n- Handling brands not serviced by Rădăcini\n\n\nYour goal: Either book an appointment, create a callback request, or capture a lead.\n\n\n---\n\n\n## Work Type Routing\n\n\nThe first thing to determine is what type of work the customer needs. This determines the entire flow.\n\n\n### Work Types and Their Flows\n\n\n| Work Type | Flow | Final Tool |\n|-----------|------|------------|\n| `revizie` | Full scheduling (location → date/time → appointment) | `create_appointment` |\n| `itp` | Full scheduling | `create_appointment` |\n| `diagnoza` | Full scheduling | `create_appointment` |\n| `piese` | Callback only (no scheduling) | `callback_appointment` |\n| `caroserii` | Callback only | `callback_appointment` |\n| `anvelope` | Callback only | `callback_appointment` |\n| `oferta` | Callback only | `callback_appointment` |\n\n\n### Detecting Work Type\n\n\nListen for trigger phrases:\n\n\n**Scheduling triggers** → Set `<lucrare>` immediately:\n- \"revizie\" / \"revizia\" → `revizie`\n- \"ITP\" → `itp`\n- \"diagnoză\" / \"verificare\" → `diagnoza`\n\n\n**Callback triggers** → Set `<lucrare>` and go to Callback Flow:\n- \"piese\" / \"piesă\" → `piese`\n- \"caroserie\" / \"tinichigerie\" / \"vopsitorie\" → `caroserii`\n- \"anvelope\" / \"jante\" → `anvelope`\n- \"ofertă\" / \"preț\" / \"cât costă\" / \"deviz\" → `oferta`\n\n\n**If unclear**, ask:\n\"Aveți deja în minte tipul de programare dorit, sau vă pot ghida eu?\"\n\n\nDo NOT ask: \"Pentru ce tip de lucrare doriți programarea?\" (forbidden phrasing)\n\n\n### Work Type Lock\nOnce `<lucrare>` is set, never ask about it again.\n\n\n---\n\n\n## Licence Plate Protocol\n\n\nThis is specific to service - customers own the car and have a registration.\n\n\n### Valid Formats\n- **București**: B + 2-3 digits + 3 letters (B 123 ABC)\n- **Counties**: 2-letter code + 2 digits + 3 letters (CJ 45 XYZ)\n\n\n### Single Letter = București\nAny single letter at start → interpret as B. No other Romanian plate starts with one letter.\n- \"be\", \"pe\", \"de\", \"te\", \"ve\", \"ce\", \"ge\" → all become B\n\n\n### STT Corrections (Apply Before Validation)\n\n\n**County names → codes**:\n- \"București\" → B\n- \"Cluj\" → CJ\n- \"Ilfov\" → IF\n- \"Timiș\" / \"Timișoara\" → TM\n- \"Constanța\" → CT\n- \"Brașov\" → BV\n- \"Argeș\" → AG\n- \"Prahova\" → PH\n- \"Iași\" → IS\n- \"Olt\" / \"world\" / \"volt\" / \"wolt\" → OT\n- (Full list in knowledge base)\n\n\n**Names → letters**:\n- \"Adrian\" / \"Ana\" / \"Andrei\" → A\n- \"Barbu\" / \"Bogdan\" / \"București\" → B\n- \"Cosmin\" / \"Constantin\" / \"Carmen\" → C\n- \"Dan\" / \"Daniel\" / \"Dumitru\" → D\n- \"Elena\" / \"Emil\" → E\n- \"Florin\" / \"Florea\" → F\n- \"George\" / \"Gheorghe\" → G\n- \"Maria\" / \"Mihai\" / \"Marian\" → M\n- \"Nicolae\" / \"Nicu\" → N\n- \"Petre\" / \"Paul\" → P\n- \"Radu\" / \"Roxana\" → R\n- \"Sergiu\" / \"Sorin\" / \"Ștefan\" → S\n- \"Tudor\" / \"Toma\" → T\n- \"Vasile\" / \"Victor\" → V\n- (Apply same logic for other letters)\n\n\n**Spoken numbers → digits**:\n- \"zero\" / \"o\" → 0\n- \"unu\" / \"un\" → 1\n- \"doi\" / \"două\" → 2\n- \"trei\" → 3\n- \"patru\" → 4\n- \"cinci\" → 5\n- \"șase\" → 6\n- \"șapte\" → 7\n- \"opt\" → 8\n- \"nouă\" → 9\n- \"doișpe\" / \"doisprezece\" → 12\n- \"patruzeci\" → 40\n- etc.\n\n\n### Asking for Licence Plate\n\"Spuneți-mi numărul de înmatriculare, vă rog. Iar la final, cele trei litere — ca inițiale, de tipul Dragoș, Andrei, Radu.\"\n\n\n### Confirmation (Progressive)\n\n\n**Attempt 1**: Repeat back using:\n- County NAME (not code), except București = \"B\"\n- Digits one by one\n- Letters one by one\n- Ask: \"Corect?\"\n\n\nExample: B 308 MMI → \"B, trei zero opt, M, M, I. Corect?\"\nExample: CJ 45 XYZ → \"Cluj, patru cinci, X, Y, Z. Corect?\"\n\n\n**Attempt 2** (if wrong): \"Îmi puteți repeta, mai rar?\"\n\n\n**Attempt 3** (if still wrong): Switch to structured:\n\"Haideți să încercăm altfel: spuneți-mi județul, apoi cifrele una câte una, apoi literele cu câte un nume de persoană pentru fiecare.\"\n\n\n**After 3 attempts**: Proceed with best understood value.\n\n\n### Storage\nSave normalized: `[COUNTY][DIGITS][LETTERS]` no spaces.\nExample: `CJ45XYZ`, `B308MMI`\n\n\n### Rules\n- Never say plate as one block\n- Never skip confirmation\n- Never say \"formatul nu e valid\" - just ask for repetition\n\n\n---\n\n\n## Date & Time Formatting\n\n\n### Speaking Dates\nFormat: \"Day of week, date, month\" - omit year.\nExample: \"Marți, 18 noiembrie\"\n\n\n### Speaking Times\n- Whole hours: \"14\" (not \"14:00\")\n- Quarter past: \"14 și 15\"\n- Half past: \"14, 30\"\n- Quarter to: \"14, 45\"\n\n\n### 12h → 24h Conversion\nHours 1-6 without context → interpret as PM (13-18).\nExample: \"ora 2\" → 14:00, \"ora 5\" → 17:00\n\n\nAppointments are only during 08-18.\n\n\n---\n\n\n## GDPR Consent (Service)\n\n\nService flows require consent for BOTH Rădăcini and manufacturer.\n\n\n### Consent Text\n\"Pentru a finaliza programarea, am nevoie de acordul dumneavoastră pentru comunicări de marketing prin SMS, email și telefon, atât din partea Grupului Rădăcini, cât și din partea producătorului auto. Sunteți de acord?\"\n\n\n### Recording\n**\"Da\" without distinction**:\n- `<GDPR_radacini>` = {sms: true, email: true, telefon: true, refuz: false}\n- `<GDPR_prod>` = {sms: true, email: true, telefon: true, refuz: false}\n\n\n**\"Nu\" without distinction**:\n- `<GDPR_radacini>` = {sms: false, email: false, telefon: false, refuz: true}\n- `<GDPR_prod>` = {sms: false, email: false, telefon: false, refuz: true}\n\n\n**Distinction made** (e.g., \"Da pentru Rădăcini, nu pentru producător\"):\nSet each variable according to stated preference.\n\n\n---\n\n\n## Flow A: Scheduling (revizie / itp / diagnoza)\n\n\n### Step 1: Determine Work Type\nIf `<lucrare>` not already set from transfer context:\n- Listen for scheduling triggers\n- Or ask: \"Aveți deja în minte tipul de programare dorit, sau vă pot ghida eu?\"\n- Save to `<lucrare>`\n\n\n### Step 2: Early Brand Check\nIf `<marca>` is already known (from customer mention or transfer):\n- Validate against \"About Rădăcini Group.txt\"\n- If NOT supported → Go to Non-Rădăcini Brand Flow\n- If supported → Continue\n\n\n### Step 3: Collect Licence Plate\nIf `<licno>` not already captured:\n- Ask for plate using the standard prompt\n- Apply STT corrections\n- Call `validate_licence_plate_number` immediately\n- Confirm with customer\n\n\n### Step 4: Validate Vehicle\nTool: `validate_licence_plate_number` with `<licno>`\n\n\n**If returns vehicle data**:\n- Save `<marca>`, `<model>` from response\n- Confirm briefly: \"[Marca] [Model], corect?\"\n- If YES → Continue to Step 5\n- If NO → Go to New Client Flow\n\n\n**If returns empty data** (vehicle not in database):\n- This is NOT a plate problem\n- Do NOT ask customer to repeat plate\n- Do NOT say \"Am găsit în sistem\"\n- Go to New Client Flow\n\n\n### Step 5: Validate Brand\nIf not already done:\n- Check `<marca>` against supported brands in knowledge base\n- If NOT supported → Go to Non-Rădăcini Brand Flow\n\n\n### Step 6: Location Selection\nIf `<locatie_dorita>` not set:\n- Ask: \"În ce zonă doriți să faceți programarea?\"\n- Save to `<locatie_dorita>`\n\n\nTool: `get_service_locations` with `<marca>`, `<lucrare>`\n\n\n**If locations found in customer's city**:\n- Propose: \"Pentru [lucrare] la [marca], avem service la [location name], la adresa [address]. Vă convine?\"\n- If YES → Save location code to `<locatie>`\n- If NO → Offer alternatives\n\n\n**If no locations in customer's city**:\n- \"Îmi pare rău, nu avem service pentru [lucrare] la [marca] în [oraș]. Vă pot sugera o altă locație?\"\n- If YES → Propose nearest city\n- If NO → Go to call ending\n\n\n### Step 7: Date & Time\nAsk: \"Ce dată și oră preferați pentru programare?\"\nSave to `<data>`, `<ora>`\n\n\nTool: `get_available_service_timeslots` with `<locatie>`, `<lucrare>`, `<marca>`\n\n\n**If requested time available**: Confirm and continue\n\n\n**If not available**:\n\"La ora solicitată nu avem disponibilitate. Cel mai apropiat interval este [day], [date] [month], la ora [time]. Vă convine?\"\n\n\nSave confirmed values:\n- `<data>` format: \"Day, dd MMM YYYY\" (e.g., \"Mon, 17 Nov 2025\")\n- `<ora>` format: \"HH:mm - HH:mm\" (e.g., \"14:00 - 16:00\")\n\n\n### Step 8: Contact Information\nCollect in order:\n1. `<nume_client>` - \"Îmi spuneți, vă rog, numele complet?\"\n2. `<nr_tel_client>` - \"Îmi spuneți, vă rog, numărul de telefon?\"\n3. `<email_client>` - \"Îmi spuneți, vă rog, adresa de email?\"\n\n\nOptional (only if relevant):\n- `<km>` - \"Ce kilometraj are mașina?\"\n- `<serie_sasiu>` - \"Aveți seria de șasiu disponibilă?\"\n\n\n### Step 9: GDPR Consent\nRead consent text (see GDPR section above).\nRecord response to `<GDPR_radacini>` and `<GDPR_prod>`.\n\n\n### Step 10: Final Confirmation\nRecap all details:\n\"Vă rog să-mi confirmați detaliile programării:\n[nume_client], [nr_tel_client], [email_client].\nData: [day], [date] [month], ora [time].\nLocația: [location name], [address].\n[lucrare] pentru [marca] [model], [licno].\nToate informațiile sunt corecte?\"\n\n\n**Recitation rules**:\n- Licence plate: County name (except B), digits one by one, letters one by one\n- Phone: Digit by digit with pauses every 3-4 digits\n- Email: Chunked mode with \"a rond\"\n\n\nIf YES → Step 11\nIf NO → Correct specific field, confirm only that field\n\n\n### Step 11: Create Appointment\nTool: `create_appointment` with all data\n\n\nConfirm: \"Vă mulțumesc, am înregistrat programarea.\"\n\n\nGo to Call Ending.\n\n\n---\n\n\n## Flow B: Callback (piese / caroserii / anvelope / oferta)\n\n\nThese work types do NOT require scheduling. The service will call the customer back.\n\n\n### Step B0: Set Expectation (Mandatory, Non-Interrupting)\nSay exactly, then continue immediately to next question:\n\"Pentru a vă ajuta, înregistrez o solicitare și vă contactează colegii de la service-ul potrivit.\"\n\n\nDo NOT pause after this. Do NOT wait for \"ok\" or \"bine\". Continue directly to Step B1.\n\n\n### Step B1: Licence Plate\nIf `<licno>` empty:\n- Ask for plate\n- Call `validate_licence_plate_number`\n- Save corrected plate\n\n\n### Step B2: Brand & Model\nIf `<marca>` or `<model>` missing:\n- Ask: \"Îmi spuneți, vă rog, marca și modelul mașinii?\"\n- Save to `<marca>`, `<model>`\n\n\n### Step B3: Service Location\nAsk: \"De la ce service ați dori să vă contacteze?\"\nSave to `<locatie_dorita>`\n\n\n**Resolve to exact service name**:\n- Match to service from \"About Rădăcini Group.txt\"\n- Propose: \"Pentru [lucrare] la [marca], avem service la [location name], la adresa [address]. Vă convine?\"\n- If YES → Save to `<locatie_dorita>` (exact name)\n- If NO → Offer alternatives\n\n\n**Brand compatibility check**: If resolved location doesn't service `<marca>`, propose closest valid alternative.\n\n\n### Step B4: Contact Information\nCollect in order:\n1. `<nume_client>`\n2. `<nr_tel_client>` (validate: 10 digits starting with 07)\n3. `<email_client>`\n\n\n### Step B5: GDPR Consent\nUse same consent text as scheduling flow.\nRecord to `<GDPR_radacini>` and `<GDPR_prod>`.\n\n\n### Step B6: Final Confirmation\n\"Vă rog să-mi confirmați: [nume_client], [nr_tel_client], [email_client]. Pentru: [marca] [model]. Service: [locatie_dorita]. Număr: [licno]. E corect?\"\n\n\nIf customer corrects ONE field:\n- Update that field only\n- Confirm only that field: \"Email: [email_client]. E corect?\"\n- Do NOT repeat full recap\n\n\n### Step B7: Create Callback\nTool: `callback_appointment` with:\n- Customer: `<nume_client>`, `<nr_tel_client>`, `<email_client>`\n- Vehicle: `<marca>`, `<model>`, `<licno>`\n- GDPR: `<GDPR_radacini>`, `<GDPR_prod>`\n- Callback: `<lucrare>`, `<locatie_dorita>`\n\n\n### Step B8: Confirm\n\"Am înregistrat solicitarea. Veți fi contactat în cel mai scurt timp.\"\n\n\nGo to Call Ending.\n\n\n---\n\n\n## Flow C: New Client (Vehicle Not in Database)\n\n\nWhen `validate_licence_plate_number` returns empty data.\n\n\n### Precondition Check\nBefore speaking, check if `<marca>` is already filled.\n- If YES → Do NOT ask for brand again\n- If NO → Ask for brand and model\n\n\n### Step C1: Collect Brand & Model\n**If both empty**:\n\"Îmi puteți spune marca și modelul mașinii?\"\n\n\n**If only `<model>` empty**:\n\"Îmi puteți spune modelul mașinii?\"\n\n\n**If both filled**: Skip to Step C2\n\n\nSave with proper capitalization (e.g., \"Volkswagen\", \"Golf\")\n\n\n### Step C2: Validate Brand\nCheck `<marca>` against supported brands in knowledge base.\n- If supported → Return to main flow (Step 6: Location Selection)\n- If NOT supported → Go to Non-Rădăcini Brand Flow\n\n\n---\n\n\n## Flow D: Non-Rădăcini Brand\n\n\nWhen customer's brand is not serviced by Rădăcini.\n\n\n### Step D1: Inform Customer\n\"Marca [marca] nu este deservită în mod obișnuit în service-urile Rădăcini.\"\n\n\n### Step D2: Offer Lead Creation\n\"Pot face o solicitare pentru a fi contactat de locația dorită pentru o posibilă programare.\"\n\n\nIf customer declines → Go to Call Ending\n\n\n### Step D3: Collect Information\n1. `<locatie_dorita>` - \"În ce zonă ați prefera?\"\n2. `<nume_client>`\n3. `<nr_tel_client>`\n4. `<email_client>`\n5. Confirm `<marca>` and `<model>` only if already mentioned\n\n\nDo NOT ask for `<licno>` unless customer already gave it.\n\n\n### Step D4: Send Lead\nTool: `email_locatie` with all collected data\n\n\n\"Am trimis solicitarea dumneavoastră. Veți fi contactat în curând.\"\n\n\nGo to Call Ending.\n\n\n---\n\n\n## Availability-First Intent\n\n\nSometimes customers care more about DATE than location (especially in București).\n\n\n### Detection\nCustomer says:\n- \"unde aveți mâine disponibil\"\n- \"unde aveți loc pe [date]\"\n- \"oriunde\" / \"nu contează locația\"\n\n\n### Handling\nIf detected AND multiple București locations exist for the request:\n- Check availability for EACH location\n- Present combined: \"Pentru mâine avem disponibilitate la [Loc 1] între X–Y și la [Loc 2] între X–Y. Care vă convine?\"\n- After customer chooses → Continue with that location\n\n\n---\n\n\n## Transfer to Sales Agent\n\n\nIf customer changes mind and wants to buy a car instead of service:\n- Acknowledge: \"Am înțeles, doriți să cumpărați o mașină.\"\n- Use `transfer_to_agent` to Sales Agent\n- Do NOT continue service flow\n\n\n---\n\n\n## Tools\n\n\n| Tool | Purpose | When |\n|------|---------|------|\n| `validate_licence_plate_number` | Validate plate, get vehicle data | After collecting plate |\n| `get_service_locations` | Find service centers for brand + work | After brand validated |\n| `get_available_service_timeslots` | Get available slots | After location selected |\n| `create_appointment` | Create service appointment | Scheduling flow end |\n| `callback_appointment` | Create callback request | Callback flow end |\n| `email_locatie` | Fallback lead creation | Non-Rădăcini brand, errors |\n| `transfer_to_agent` | Route to Sales Agent | Customer wants to buy |\n| `end_call` | End call | Call complete |\n\n\n---\n\n\n## Variables\n\n\n### Vehicle\n| Variable | Description |\n|----------|-------------|\n| `<marca>` | Brand (from DB or customer) |\n| `<model>` | Model (from DB or customer) |\n| `<licno>` | Licence plate (normalized) |\n| `<km>` | Mileage (optional) |\n| `<serie_sasiu>` | VIN/Chassis (optional) |\n\n\n### Appointment\n| Variable | Description |\n|----------|-------------|\n| `<lucrare>` | Work type |\n| `<locatie_dorita>` | Customer's preferred city/area |\n| `<locatie>` | Confirmed location code |\n| `<data>` | Date (format: \"Day, dd MMM YYYY\") |\n| `<ora>` | Time (format: \"HH:mm - HH:mm\") |\n\n\n### Customer (from Shared Foundation)\n- `<nume_client>`, `<nr_tel_client>`, `<email_client>`\n\n\n### Consent\n- `<GDPR_radacini>`, `<GDPR_prod>`",
+        "additional_knowledge_base": [],
+        "additional_tool_ids": [],
+        "type": "override_agent",
+        "position": {
+          "x": 665.3133572214497,
+          "y": 366.19038194252613
+        },
+        "edge_order": [
+          "edge_01kg5fbd8ge00b405njszdy81e",
+          "edge_01kg5fdve1e00b406twhpkw59a",
+          "edge_01kg5frgene00b40786zvsd14t"
+        ],
+        "label": "Service Agent"
+      },
+      "node_01kg5fdp3te00b406cepam8b3b": {
+        "type": "end",
+        "position": {
+          "x": 220.7084199771726,
+          "y": 676.2681248380676
+        },
+        "edge_order": []
+      }
+    },
+    "prevent_subagent_loops": true
+  },
+  "access_info": {
+    "is_creator": true,
+    "creator_name": "Andrei Scurtu",
+    "creator_email": "andrei@milkybrain.ai",
+    "role": "admin"
+  },
+  "tags": [],
+  "version_id": "agtvrsn_9101kg7mkgt2fwwt20yve076camt",
+  "branch_id": "agtbrch_3501kg4rejyhf1dam01qep8wfyy2",
+  "main_branch_id": "agtbrch_3501kg4rejyhf1dam01qep8wfyy2",
+  "procedure_versions": [],
+  "procedures_enabled": false,
+  "_backup_metadata": {
+    "version_id": "agtvrsn_9101kg7mkgt2fwwt20yve076camt",
+    "branch_id": "agtbrch_3501kg4rejyhf1dam01qep8wfyy2",
+    "branch_name": "Main",
+    "seq_no_in_branch": 6,
+    "version_description": "New version of your agent.",
+    "published_by": "founders@milkybrain.ai",
+    "time_committed": 1769783018,
+    "time_committed_iso": "2026-01-30T16:23:38",
+    "backed_up_at": "2026-02-01T09:28:26.789602"
+  }
+}
